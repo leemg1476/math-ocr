@@ -1,0 +1,152 @@
+[
+  {
+    "id": "K1",
+    "source": "nklife",
+    "publisher": "국립국어연구원",
+    "layout": "인사 발령 및 연락처 공지",
+    "page": 4,
+    "crop": null,
+    "url": "https://www.korean.go.kr/nkview/nklife/1992_1/1992_0113.pdf",
+    "source_ppi": [
+      300.0,
+      300.0
+    ],
+    "input_px": [
+      1033,
+      1559
+    ],
+    "sha256_pdf": "571994a6ca70dbf7acc1ec06e4c9aa62c288aeb2e641f86b93f885d79e63b924",
+    "sha256_png": "f15c723c2cd1fd74fd053b902992fa85b71b85da314022a83ac0b6d8a8fadfd1",
+    "sha256_reference": "80b886919d2b07204a45617250734ecfa0eabfd4308c007f70422026b2f2e573"
+  },
+  {
+    "id": "K2",
+    "source": "fsi",
+    "publisher": "Foreign Service Institute / Yojik",
+    "layout": "한국어 회화 교재의 어휘·대화 연습",
+    "page": 90,
+    "crop": null,
+    "url": "https://www.yojik.eu/languages/FSI/Korean/Basic/Volume%201/Fsi-KoreanBasicCourseVolume1-StudentText.pdf",
+    "source_ppi": [
+      300.1,
+      300.0
+    ],
+    "input_px": [
+      1523,
+      1978
+    ],
+    "sha256_pdf": "be54b153072e53ddc69c92e0572d5009c3271a9bad12667da4fe1a459e08c783",
+    "sha256_png": "39f3c41a8e87193fe053d00b3052b95d839f62634912fbde7d5b093efcb4deb0",
+    "sha256_reference": "ab8fb8ab8520cb55d1df37cd6471f181fd07cffa64210c146eb05224024c0ede"
+  },
+  {
+    "id": "K3",
+    "source": "wb",
+    "publisher": "World Bank",
+    "layout": "도로 유지 시범사업의 연도별 예산 명세",
+    "page": 41,
+    "crop": null,
+    "url": "https://documents1.worldbank.org/curated/en/683031468047972372/pdf/multi-page.pdf",
+    "source_ppi": [
+      300.0,
+      300.0
+    ],
+    "input_px": [
+      1535,
+      1995
+    ],
+    "sha256_pdf": "f8db510257603efe31fbdc47243ad6f522d840bb2abe89ac6ccc9f0e7257e18a",
+    "sha256_png": "a20801172eed237435d7fa448cd2e22567197295906af2c023009d43c899fc31",
+    "sha256_reference": "fb371243931bc393e83975f731ffbb3ad77dcded3a24d343d1648c665fe9dbf2"
+  },
+  {
+    "id": "K4",
+    "source": "mits2",
+    "publisher": "MITS / DeRamp",
+    "layout": "컴퓨터 부품 주문 가격·납기 목록",
+    "page": 97,
+    "crop": null,
+    "url": "https://deramp.com/downloads/mfe_archive/010-S100%20Computers%20and%20Boards/00-MITS/20-Altair%20Systems/11-Altair%208800/Altair%208800%20Operator%27s%20Manual%20searchable.pdf",
+    "source_ppi": [
+      200.0,
+      200.0
+    ],
+    "input_px": [
+      1565,
+      2003
+    ],
+    "sha256_pdf": "319f85f530a42085bb9d7041437302617d947d4bc3fb9a5ddf51ad8edac7fceb",
+    "sha256_png": "476ffdcfa3164eb7546ea03b5b140c9d99b4c49afb3e77df9efd915e60dddb12",
+    "sha256_reference": "676197a2e85e5d8eff4ccd08c6224e018f4bd9d72f734301e0fd973c25e97ccb"
+  },
+  {
+    "id": "K5",
+    "source": "yell2",
+    "publisher": "National Park Service / NPS History",
+    "layout": "공원 안내 책자 내 구간별 전화 요금표",
+    "page": 76,
+    "crop": [
+      51,
+      208,
+      864,
+      645
+    ],
+    "url": "https://www.npshistory.com/publications/yell/brochures/1931.pdf",
+    "source_ppi": [
+      300.0,
+      300.0
+    ],
+    "input_px": [
+      864,
+      645
+    ],
+    "sha256_pdf": "25eb37281f8d1991770203eaeb771b02bbf53a6f7bd1b3d69c291dcfe9720179",
+    "sha256_png": "b0abf36bae591435c9df0f6be8090cf44911da782c3476c64df9f05dee73ad68",
+    "sha256_reference": "585913302d244385fb0b7b0e27ea9b5ee490af4442c86c11f34b1fed77bed536"
+  },
+  {
+    "id": "K6",
+    "source": "jfkm",
+    "publisher": "CIA / National Archives",
+    "layout": "조사위원회 색인 카드의 제목과 초록",
+    "page": 5,
+    "crop": [
+      260,
+      185,
+      967,
+      275
+    ],
+    "url": "https://www.archives.gov/files/research/jfk/releases/2022/104-10095-10314.pdf",
+    "source_ppi": [
+      300.0,
+      300.0
+    ],
+    "input_px": [
+      967,
+      275
+    ],
+    "sha256_pdf": "e498feb786a8f390d35e778b32504bdd8dfb8d6da5e4971aadbed3c8974496f3",
+    "sha256_png": "9f2ebbde40862b199fe6fe021ec5d9170352731f33e434c0a69051b886d01cd5",
+    "sha256_reference": "295403f45fecbe223375ec7ca2e1674d1734b0c6acfa7cedb221d27d7f22a6f8"
+  },
+  {
+    "id": "K7",
+    "source": "noaa",
+    "publisher": "NOAA",
+    "layout": "관측소별 마이크로필름 소장 대장",
+    "page": 69,
+    "crop": null,
+    "url": "https://repository.library.noaa.gov/view/noaa/33866/noaa_33866_DS1.pdf",
+    "source_ppi": [
+      300.0,
+      300.0
+    ],
+    "input_px": [
+      1453,
+      1918
+    ],
+    "sha256_pdf": "82d728085506ca71f155893342342b3ec45dfc66b8f6588a57166144133ab6c6",
+    "sha256_png": "07fa3df596e62573cd1fbe7e66227caaa93690a23acbe6f288c1dd0ff3e21e58",
+    "sha256_reference": "c4b936a944cff58619bd2a9f120ac1b71518cd1524fbd07f86d7ab9316f55595"
+  }
+]

@@ -11,3 +11,4 @@
 .gitattributes text eol=lf
 /v9/** -text
 /v10/** -text
+/v11/** -text
