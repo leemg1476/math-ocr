@@ -1,0 +1,10 @@
+{
+  "tax.pdf": {
+    "url": "https://www.irs.gov/pub/irs-prior/f1040--1968.pdf",
+    "sha256": "1dacbd5fa192262cb1693bcd5784b820b9d3f431e606cc177cc8a0528645aa6d"
+  },
+  "census.pdf": {
+    "url": "https://www2.census.gov/library/publications/decennial/1960/population-pc-a1/15611126ch1.pdf",
+    "sha256": "0ab96e4fcd706d779640b50f056ae95a90cffabe4fea2b3d5267e661d6ddf2cc"
+  }
+}

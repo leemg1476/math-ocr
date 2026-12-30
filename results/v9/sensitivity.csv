@@ -1,0 +1,89 @@
+﻿group,method,unit,omitted,fields_in_unit,correct_in_unit,unit_recall,recall_without_unit,strict_without_unit
+new,v8,input,F1,60,16,26.6667,63.3452,70.7757
+new,v8,input,F2,113,99,87.6106,53.6346,68.385
+new,v8,input,F3,38,29,76.3158,58.7329,71.2803
+new,v8,input,F4,174,144,82.7586,50.8929,70.456
+new,v8,input,F5,136,0,0.0,76.5432,84.8129
+new,v8,input,F6,101,84,83.1683,55.2783,70.0227
+new,v8,publisher,Federal Reserve,136,0,0.0,76.5432,84.8129
+new,v8,publisher,Korean journal,385,288,74.8052,35.443,41.2625
+new,v8,publisher,USGS,101,84,83.1683,55.2783,70.0227
+new,v92,input,F1,60,41,68.3333,91.1032,89.2872
+new,v92,input,F2,113,104,92.0354,88.2122,88.3407
+new,v92,input,F3,38,29,76.3158,89.726,88.3454
+new,v92,input,F4,174,145,83.3333,91.0714,90.152
+new,v92,input,F5,136,135,99.2647,86.0082,86.3022
+new,v92,input,F6,101,99,98.0198,87.1401,87.0797
+new,v92,publisher,Federal Reserve,136,135,99.2647,86.0082,86.3022
+new,v92,publisher,Korean journal,385,319,82.8571,98.7342,98.6047
+new,v92,publisher,USGS,101,99,98.0198,87.1401,87.0797
+new,tess,input,F1,60,13,21.6667,49.4662,68.9937
+new,tess,input,F2,113,94,83.1858,38.7033,64.8894
+new,tess,input,F3,38,24,63.1579,45.7192,70.391
+new,tess,input,F4,174,140,80.4598,33.7054,65.8745
+new,tess,input,F5,136,0,0.0,59.8765,82.9708
+new,tess,input,F6,101,20,19.802,52.0154,73.1205
+new,tess,publisher,Federal Reserve,136,0,0.0,59.8765,82.9708
+new,tess,publisher,Korean journal,385,271,70.3896,8.4388,25.0498
+new,tess,publisher,USGS,101,20,19.802,52.0154,73.1205
+new,pp,input,F1,60,60,100.0,82.9181,88.805
+new,pp,input,F2,113,113,100.0,81.1395,85.6416
+new,pp,input,F3,38,35,92.1053,84.0753,88.7715
+new,pp,input,F4,174,158,90.8046,82.1429,87.112
+new,pp,input,F5,136,59,43.3824,96.0905,94.3367
+new,pp,input,F6,101,101,100.0,81.5739,88.3831
+new,pp,publisher,Federal Reserve,136,59,43.3824,96.0905,94.3367
+new,pp,publisher,Korean journal,385,366,95.0649,67.5105,72.4917
+new,pp,publisher,USGS,101,101,100.0,81.5739,88.3831
+combined,v8,input,B1,26,17,65.3846,55.5866,66.7527
+combined,v8,input,B2,94,26,27.6596,60.0309,71.8273
+combined,v8,input,F1,60,16,26.6667,58.5044,63.8362
+combined,v8,input,F2,113,99,87.6106,50.2385,61.8742
+combined,v8,input,F3,38,29,76.3158,54.8295,64.8095
+combined,v8,input,F4,174,144,82.7586,47.7113,63.503
+combined,v8,input,F5,136,0,0.0,68.4818,74.4373
+combined,v8,input,F6,101,84,83.1683,51.6381,63.7873
+combined,v8,publisher,Federal Reserve,136,0,0.0,68.4818,74.4373
+combined,v8,publisher,IRS,26,17,65.3846,55.5866,66.7527
+combined,v8,publisher,Korean journal,385,288,74.8052,35.5742,43.9739
+combined,v8,publisher,US Census Bureau,94,26,27.6596,60.0309,71.8273
+combined,v8,publisher,USGS,101,84,83.1683,51.6381,63.7873
+combined,v92,input,B1,26,17,65.3846,80.8659,79.2663
+combined,v92,input,B2,94,26,27.6596,87.963,86.1865
+combined,v92,input,F1,60,41,68.3333,81.3783,77.1304
+combined,v92,input,F2,113,104,92.0354,78.2194,75.9856
+combined,v92,input,F3,38,29,76.3158,80.5398,77.4797
+combined,v92,input,F4,174,145,83.3333,79.4014,77.5638
+combined,v92,input,F5,136,135,99.2647,76.0726,75.5269
+combined,v92,input,F6,101,99,98.0198,77.5351,76.3885
+combined,v92,publisher,Federal Reserve,136,135,99.2647,76.0726,75.5269
+combined,v92,publisher,IRS,26,17,65.3846,80.8659,79.2663
+combined,v92,publisher,Korean journal,385,319,82.8571,77.591,69.5292
+combined,v92,publisher,US Census Bureau,94,26,27.6596,87.963,86.1865
+combined,v92,publisher,USGS,101,99,98.0198,77.5351,76.3885
+combined,tess,input,B1,26,14,53.8462,47.486,69.5516
+combined,tess,input,B2,94,49,52.1277,47.0679,72.7939
+combined,tess,input,F1,60,13,21.6667,50.0,69.2111
+combined,tess,input,F2,113,94,83.1858,41.3355,66.3173
+combined,tess,input,F3,38,24,63.1579,46.875,70.2297
+combined,tess,input,F4,174,140,80.4598,37.6761,66.9876
+combined,tess,input,F5,136,0,0.0,58.4158,79.4265
+combined,tess,input,F6,101,20,19.802,52.1061,72.2439
+combined,tess,publisher,Federal Reserve,136,0,0.0,58.4158,79.4265
+combined,tess,publisher,IRS,26,14,53.8462,47.486,69.5516
+combined,tess,publisher,Korean journal,385,271,70.3896,23.2493,49.8371
+combined,tess,publisher,US Census Bureau,94,49,52.1277,47.0679,72.7939
+combined,tess,publisher,USGS,101,20,19.802,52.1061,72.2439
+combined,pp,input,B1,26,25,96.1538,83.7989,85.4348
+combined,pp,input,B2,94,74,78.7234,85.0309,89.5541
+combined,pp,input,F1,60,60,100.0,82.8446,85.5766
+combined,pp,input,F2,113,113,100.0,81.399,83.2134
+combined,pp,input,F3,38,35,92.1053,83.8068,85.8302
+combined,pp,input,F4,174,158,90.8046,82.2183,84.3191
+combined,pp,input,F5,136,59,43.3824,93.3993,89.7778
+combined,pp,input,F6,101,101,100.0,81.7473,85.501
+combined,pp,publisher,Federal Reserve,136,59,43.3824,93.3993,89.7778
+combined,pp,publisher,IRS,26,25,96.1538,83.7989,85.4348
+combined,pp,publisher,Korean journal,385,366,95.0649,72.549,75.1851
+combined,pp,publisher,US Census Bureau,94,74,78.7234,85.0309,89.5541
+combined,pp,publisher,USGS,101,101,100.0,81.7473,85.501

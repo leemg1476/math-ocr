@@ -1,0 +1,30 @@
+{
+  "ko2.pdf": {
+    "url": "https://www.e-cep.org/upload/pdf/jkps-24-8-743.pdf",
+    "sha256": "cccc615b9f3d5e3208bd88a2da4d1fb5e401e17c2ebc3c0fc72ad432da39e5f3"
+  },
+  "ko4.pdf": {
+    "url": "https://www.e-cep.org/upload/pdf/jkps-27-10-945.pdf",
+    "sha256": "2a84313753d4b37eb6153dcb8cc568203dc9d6c9fd65b7c7bfc205ce24754d1b"
+  },
+  "ko0.pdf": {
+    "url": "https://www.e-cep.org/upload/pdf/jkps-32-11-1469.pdf",
+    "sha256": "671adcc0b2a1642c2753e7b232095349451ab3ee192eab5a4317a65fb933f965"
+  },
+  "ne85.pdf": {
+    "url": "https://pubs.usgs.gov/wdr/1985/ne-85-1/report.pdf",
+    "sha256": "8265c4e2dab86fc32c3114d25efca0957e5f2e9d61c14ea8da5fda49607011ab"
+  },
+  "fr0.pdf": {
+    "url": "https://fraser.stlouisfed.org/files/docs/publications/FRB/1960s/frb_011960.pdf",
+    "sha256": "6f1a6ce5038f1ff5494a071687f9e65cdb664463081c7f751c127b7f8dddd87e"
+  },
+  "wa0.pdf": {
+    "url": "https://pubs.usgs.gov/wsp/1722/report.pdf",
+    "sha256": "ea6ad51461ec84add0ec4e318cc4250f147fb895b2a07c5de892fb742f31b36b"
+  },
+  "ko3.pdf": {
+    "url": "https://www.e-cep.org/upload/pdf/jkps-28-8-741.pdf",
+    "sha256": "875a64bc9576869169b369bbf2d2342bcdf5f1e95b4f17154560434681ef4bbd"
+  }
+}

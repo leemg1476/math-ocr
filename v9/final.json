@@ -1,0 +1,153 @@
+[
+  {
+    "id": "F1",
+    "source": "kt1",
+    "page": 2,
+    "crop": [
+      10,
+      178,
+      1090,
+      824
+    ],
+    "split": "fixed_evaluation",
+    "source_px": [
+      1994,
+      2944
+    ],
+    "source_ppi": [
+      300.0,
+      300.0
+    ],
+    "input_px": [
+      1090,
+      824
+    ],
+    "sha256_png": "468c8dc5507f5afb1c47fb9181672a934173a17cb1dd561c65f8ef1e480b62de",
+    "sha256_reference": "ef928bbd41681734a5081cde6154d3720c4d541e808fcb7d5c0fa0c8e03ef15d"
+  },
+  {
+    "id": "F2",
+    "source": "kt0",
+    "page": 2,
+    "crop": [
+      67,
+      178,
+      1104,
+      912
+    ],
+    "split": "fixed_evaluation",
+    "source_px": [
+      2029,
+      2896
+    ],
+    "source_ppi": [
+      300.0,
+      300.0
+    ],
+    "input_px": [
+      1104,
+      912
+    ],
+    "sha256_png": "41c440c658c23ce13142a38672c1ea4663a2e9f8bbc863b6f6bd1470b7d3f89d",
+    "sha256_reference": "aadbe6db51ebe3298e4320c9e9fecd56adcfc3cc55f467c4c508f8599e5c68c7"
+  },
+  {
+    "id": "F3",
+    "source": "kt4",
+    "page": 2,
+    "crop": [
+      599,
+      225,
+      543,
+      761
+    ],
+    "split": "fixed_evaluation",
+    "source_px": [
+      1967,
+      2867
+    ],
+    "source_ppi": [
+      300.0,
+      300.0
+    ],
+    "input_px": [
+      543,
+      761
+    ],
+    "sha256_png": "e4bc2992e6a5498a989554b1b590da5d9a9076c3cba2f9b06ef558cf0574dd4a",
+    "sha256_reference": "3f74407489b3583c96db2f82c8a98ecf1f5b20b485d4f87793cc8685c860a239"
+  },
+  {
+    "id": "F4",
+    "source": "kt3",
+    "page": 3,
+    "crop": null,
+    "split": "fixed_evaluation",
+    "source_px": [
+      2025,
+      2867
+    ],
+    "source_ppi": [
+      300.0,
+      300.0
+    ],
+    "input_px": [
+      1215,
+      1721
+    ],
+    "sha256_png": "c8f684705aea937d2309c0d1d7a201e04286c3dd545e226361e623be8e59e9e0",
+    "sha256_reference": "1cf8db4a26e1508b97a7e92729860ef033b7c877270e257ada398968d7ba6de9"
+  },
+  {
+    "id": "F5",
+    "source": "fr2",
+    "page": 48,
+    "crop": [
+      190,
+      446,
+      1150,
+      142
+    ],
+    "split": "fixed_evaluation",
+    "source_px": [
+      2563,
+      3302
+    ],
+    "source_ppi": [
+      300.0,
+      300.0
+    ],
+    "input_px": [
+      1150,
+      142
+    ],
+    "sha256_png": "0e2045215d14fe9bbfb168e8c5428dee79f97aeb1f013deaafc73ee917c6bc91",
+    "sha256_reference": "3dd349982ad0973235c4f82a0b4fae1ee9b853588d83a249c4d6ee31a9961f2f"
+  },
+  {
+    "id": "F6",
+    "source": "ww",
+    "page": 26,
+    "crop": [
+      88,
+      733,
+      824,
+      218
+    ],
+    "split": "fixed_evaluation",
+    "source_px": [
+      2176,
+      3550
+    ],
+    "source_ppi": [
+      400.0,
+      400.0
+    ],
+    "input_px": [
+      824,
+      218
+    ],
+    "sha256_png": "28ed53e01845ee9c73d14032f41533669b91258be12f84907234fc44099fbfc7",
+    "sha256_reference": "89d74cfac89136276997cf17a19ccd46225050f5650bc372a0e6f81e5250afc4"
+  }
+]

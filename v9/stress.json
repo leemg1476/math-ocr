@@ -1,0 +1,54 @@
+[
+  {
+    "id": "B1",
+    "source": "tax",
+    "page": 1,
+    "crop": [
+      238,
+      746,
+      965,
+      216
+    ],
+    "split": "additional_publishers",
+    "source_px": [
+      2926,
+      178
+    ],
+    "source_ppi": [
+      390.4,
+      391.2
+    ],
+    "input_px": [
+      965,
+      216
+    ],
+    "sha256_png": "e525c5462df185f5e7eafd8bb4274950b358fae4afe898eb702bb8af561c1f8a",
+    "sha256_reference": "81ea748347bc98fb3e715edd4000dc52695032c00a56888a821b970204496742"
+  },
+  {
+    "id": "B2",
+    "source": "census",
+    "page": 3,
+    "crop": [
+      0,
+      132,
+      1197,
+      406
+    ],
+    "split": "additional_publishers",
+    "source_px": [
+      2556,
+      3305
+    ],
+    "source_ppi": [
+      300.0,
+      300.0
+    ],
+    "input_px": [
+      1197,
+      406
+    ],
+    "sha256_png": "d924d150905aa86fc2a9c8b98d914de5115858db49adae10ca1cfb8f33bf2172",
+    "sha256_reference": "3796a5ed12f5649614d1c1131ecb845383a00999c71ebc0b75da2563fc13c432"
+  }
+]

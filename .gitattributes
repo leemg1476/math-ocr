@@ -9,3 +9,4 @@
 *.md text eol=lf
 .gitignore text eol=lf
 .gitattributes text eol=lf
+/v9/** -text

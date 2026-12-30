@@ -1,0 +1,168 @@
+﻿module,line,numeric_comparison
+columns.py,55,nd(txt) < 2
+columns.py,59,0.66 * H < b[3] - b[1] < 1.27 * H
+columns.py,65,j + 1 == len(g)
+columns.py,69,right > 1.05
+columns.py,71,left < 1.12
+columns.py,73,txt[j + 1] == '.'
+columns.py,79,b - y < 0.65 * H
+columns.py,80,r - x < 0.5 * H
+columns.py,86,0.35 < (r - x) / H < 1.32
+columns.py,87,0.32 < (b - y) / H < 1.58
+columns.py,94,g[k][1][0] - g[k - 1][1][2] > 0.5 * H
+columns.py,122,m.pos - cols[-1][0].pos > (policy.sign_width if role != 'sep' else policy.decimal_width) * m.h
+columns.py,127,len(set((q.row for q in c))) >= 2
+columns.py,159,n < 2
+columns.py,171,precision != 3
+columns.py,191,m.gap[1] > policy.padded_gap
+columns.py,202,min(cut.shape) < 4
+columns.py,204,"cut > max(32, 0.45 * cut.max())"
+columns.py,207,0 < u
+columns.py,207,0 < v
+columns.py,207,h >= 0.36 * (b - y)
+columns.py,227,q[2] == '0'
+columns.py,229,abs(z[2][0] - b[0]) < 0.55 * h
+columns.py,229,z[0] != i
+columns.py,230,z[3][2] == '0'
+columns.py,231,len(zeros) < 0.72 * len(peers)
+columns.py,231,len(zeros) < 3
+columns.py,234,"np.sum(p * center) / max(0.001, np.linalg.norm(center)) > 0.73"
+columns.py,259,x - last > 0.56 * row_line.H
+columns.py,261,"(idx, j - 1) not in fixes"
+columns.py,270,x - last > 1.13 * row_line.H
+columns.py,296,block[-1][2] == 0
+columns.py,301,nd(target) < 3
+columns.py,301,target.count('±') < 1
+columns.py,306,"abs(len(tail) - len(target)) > max(8, 0.4 * len(target))"
+columns.py,313,"dd > max(1, int(0.17 * nd(target)))"
+columns.py,323,"penalty <= max(5, 0.46 * len(target))"
+columns.py,330,line.count('=') < 2
+columns.py,342,len(slots) == len(forms) >= 2
+columns.py,344,count >= 2
+columns.py,379,o.geom[j][0] - o.geom[j - 1][2] < 1
+columns.py,392,seq != o.s[:-2] + '0'
+columns.py,402,abs(q.r - o.r) < 0.36 * row_line.H
+columns.py,403,abs(q.x - o.x) < 0.36 * row_line.H
+columns.py,405,sum((len(s) == len(seq) for s in targets)) < 3
+columns.py,420,len(spans) < 4
+columns.py,422,"sum((nd(o.s) for o in row_line.best())) < 0.64 * len(row_line.line().replace(' ', ''))"
+columns.py,426,sum((c.isalpha() for c in row_line.line())) >= 2
+columns.py,430,"sum((h for s, h, p in spans)) < 3"
+columns.py,439,"sum((a == b for a, b in zip(fmt, t))) >= 0.66 * len(fmt)"
+columns.py,442,matches >= 2
+columns.py,456,"LE.distance(a, b) > max(1, 0.12 * len(b))"
+columns.py,456,len(b) < len(a) - 1
+columns.py,485,line.count(src) == 1
+columns.py,492,nd(s) >= 2
+columns.py,495,k >= 0
+columns.py,495,line.count('+' + s[1:]) == 1
+columns.py,499,line.count(alt) == 1
+columns.py,504,line.count(src) == 1
+columns.py,522,h >= 3 * H
+columns.py,522,x > 5
+columns.py,526,"sum((y - 2 <= 0.5 * (row_line.lo + row_line.hi) <= y + h + 2 for x, y, w, h in vertical)) >= 3"
+columns.py,527,y - 2 <= 0.5 * (row_line.lo + row_line.hi) <= y + h + 2
+columns.py,536,row_line.H > 11
+columns.py,543,"abs(row_line.H / max(1, meta.get('pitch', 0)) - 1.45) < 0.105"
+columns.py,544,nd(s) < 6
+columns.py,544,s.count('.') >= 3
+columns.py,548,nd(s) >= 4
+columns.py,555,len(raw[i]) <= 3
+columns.py,563,len(s) > 5
+columns.py,563,nd(s) > 2
+resegment.py,18,group[0].role == 'sep'
+resegment.py,18,len(pm) < 0.48 * len(group)
+resegment.py,18,len(pm) < 3
+resegment.py,25,nd(row_line.line()) < 3
+resegment.py,28,abs(p.row - i) < 16
+resegment.py,31,len(col) >= 2
+resegment.py,43,seq.count('±') != 1
+resegment.py,50,abs(pos - (x + r) / 2) > 0.32 * row_line.H
+resegment.py,52,boxes[-1][2] - x < 1.45 * row_line.H
+resegment.py,55,boxes[-1][2] < o.r - 1
+resegment.py,59,0.4 * row_line.H < b - y < 1.45 * row_line.H
+resegment.py,60,abs(row_line.H - np.median([m.h for m in peer])) > 0.27 * row_line.H
+resegment.py,80,pm != 1
+resegment.py,83,len(block) < 2
+resegment.py,89,len(digithead) > 3
+resegment.py,104,matches[k][0] == head[k]
+resegment.py,114,abs(len(tail) - len(target)) > 0.22 * len(target) + 3
+resegment.py,116,"LE.distance(digits(tail), digits(target)) > max(2, 0.26 * nd(target))"
+resegment.py,118,"LE.distance(tail, target) > 0.43 * len(target)"
+resegment.py,122,"sum((c.isalpha() for c in tail)) > max(2, len(fields) * 1.1)"
+resegment.py,137,"sum((bool(re.fullmatch('[+-]?\\d*[.,:]\\d{1,3}', s)) for s in fields)) < 5"
+resegment.py,149,len(records) < 3
+resegment.py,152,support < 0.6 * sum(marks.values())
+resegment.py,168,d != len(m[3])
+resegment.py,170,n < 2
+resegment.py,171,n < 0.62 * sum(counter.values())
+resegment.py,175,precision == 3
+resegment.py,185,o.r - o.x < 0.5 * row_line.H
+resegment.py,187,len(dots) >= 4
+resegment.py,191,o.x <= dots[0].x + pitch * (len(dots) + 2)
+resegment.py,194,pitch > 1
+resegment.py,195,len(group) >= 4
+resegment.py,196,"np.percentile(abs(np.diff([o.x for o in group]) - pitch), 75) < 0.24 * pitch"
+resegment.py,208,"np.diff(np.r_[0, proj, 0]) == 1"
+resegment.py,209,n < 4
+resegment.py,226,visual[:-4] == tok[:-4]
+resegment.py,227,visual[-3:] == tok[-3:]
+resegment.py,237,precision <= 2
+resegment.py,237,row_line.H < 14
+resegment.py,241,o.x - cells[-1][1] < 0.69 * row_line.H
+resegment.py,253,0.71 * row_line.H <= b - y <= 1.31 * row_line.H
+resegment.py,266,min((sum((z[4] == c for z in glyphs)) for c in '35')) >= 7
+resegment.py,266,z[4] == c
+resegment.py,269,z[4] == c
+resegment.py,275,(d < 0) == bool(k)
+resegment.py,275,d < 0
+resegment.py,276,len(cluster) >= 6
+resegment.py,281,abs(diff) < 0.005
+resegment.py,283,diff > 0
+fields.py,24,"h >= max(H * 4, len(ink) * 0.55)"
+fields.py,25,len(xs) < 5
+fields.py,44,"evidence[','] < 8"
+fields.py,44,sum(evidence.values()) < len(xs) * 2
+fields.py,46,"evidence[','] < evidence['.'] * 1.4"
+fields.py,52,n < 0.42 * len(xs)
+fields.py,58,"len(re.findall('[.,]', first[z.end():])) >= 4"
+fields.py,72,"np.diff(np.r_[0, v, 0]) == 1"
+fields.py,75,hits >= 3
+fields.py,84,k == 1
+fields.py,86,len(measured) < 2
+fields.py,99,len(measured) >= 2
+fields.py,112,len(right.split('.')[-1]) == 3
+fields.py,118,nd(z[0]) > nd(val)
+fields.py,162,abs(len(prefix[0]) - len(head[0])) <= 3
+fields.py,163,len(head[0].strip()) > 1
+fields.py,167,"abs(nd(candidate) - nd(s)) <= max(len(m) * 2, 6)"
+fields.py,168,"LE.normalized_distance(candidate, s) < 0.69"
+fields.py,190,'+' + v[1:] in candidate
+fields.py,190,"len(re.findall('\\b\\d{3,}\\b', candidate)) >= 3"
+fields.py,194,nd(candidate) > nd(s) + 1
+engine.py,22,gray.ndim != 2
+engine.py,24,np.ptp(gray) == 0
+engine.py,29,nd(old) < 6
+engine.py,31,self.revision < 92
+engine.py,37,gray < 160
+engine.py,41,"np.diff(np.r_[0, vertical.any(0), 0]) == 1"
+engine.py,42,count < 4
+engine.py,49,old.count(':') > len(old.splitlines()) * 0.85
+engine.py,50,self.info['pitch'] > 10
+engine.py,55,old.count(':') > len(old.splitlines()) * 0.8
+engine.py,56,self.info['pitch'] < 10
+engine.py,59,len(old) > 1200
+engine.py,59,nd(old) < len(old) * 0.05
+engine.py,61,sum((len(is_kr.findall(x)) for x in old.splitlines())) > 0.28 * len(old)
+engine.py,63,nd(old) < 0.09 * len(old)
+engine.py,69,self.revision >= 92
+engine.py,70,sum((row_line.nd() for row_line in ls)) > 2 * nd(old)
+engine.py,73,nd(alternative) > 2 * nd(old)
+engine.py,79,self.revision == 90
+engine.py,81,self.revision == 91
+engine.py,83,self.revision == 93
+policy.py,37,n < 4
+policy.py,37,np.ptp(x) == 0
+policy.py,44,x[splits - 1] == x[splits]
+policy.py,47,cost[j] >= total * np.exp(-2 * np.log(n) / n)
+policy.py,63,len(offsets) >= 4
