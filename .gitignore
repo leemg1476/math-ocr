@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+/newcache/
+/font_cache/
+/scanpages/
+/scanmodels/
+/scanref/
+/scansrc/
+/v8res/
+/page.*
+/layout.json
+/baseline.txt

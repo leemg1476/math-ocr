@@ -1,0 +1,130 @@
+{
+  "scansrc": {
+    "469.pdf": {
+      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20469/v469.pdf",
+      "sha256": "9fbf6b2a47ed9add5da3d80baebbb2699c04672b05a2803b45583aca6ebe178b"
+    },
+    "598.pdf": {
+      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20598/v598.pdf",
+      "sha256": "157cd02d0d917a553a8c046709da403ca3a2aabd94b819e4d1e799902d7b987a"
+    },
+    "1254.pdf": {
+      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201254/v1254.pdf",
+      "sha256": "9c84e23bea877a9343d58d7c3cb1dff048c499ce6d2ef00ec62b9d10379aa3d2"
+    },
+    "nasa.pdf": {
+      "url": "https://ntrs.nasa.gov/api/citations/19720021182/downloads/19720021182.pdf",
+      "sha256": "a81bec448dff537519c6f893b41767c7c06b5c35e01fae56581b49b019283d61"
+    },
+    "apollo.pdf": {
+      "url": "https://ntrs.nasa.gov/api/citations/19700008096/downloads/19700008096.pdf",
+      "sha256": "3314d99654ebb2ac3e3ef0ab70a84be9519a5f071cf1362118b2b20a6f161dea"
+    },
+    "language.pdf": {
+      "url": "https://www.e-cep.org/upload/pdf/jkps-34-4-465.pdf",
+      "sha256": "f6f6b56dd8794625869ba76d5d14d3a9740933dec70e29d7e49ce4a79486447d"
+    },
+    "jkps.pdf": {
+      "url": "https://www.e-cep.org/upload/pdf/jkps-34-10-1400.pdf",
+      "sha256": "276d1b81eff57943eac9bd1a17e352ada6aa3abe775156ddae9f369d5bcbe735"
+    },
+    "ear.pdf": {
+      "url": "https://www.kjorl.org/upload/pdf/0011995261.pdf",
+      "sha256": "830dca52037c52b7f9e46f4f936d37527825271730564ebc37156a816882f930"
+    },
+    "a90.pdf": {
+      "url": "https://www.e-cep.org/upload/pdf/jkps-33-12-1670.pdf",
+      "sha256": "6c4d4f153083072043121e9b9a94fb30bb66695c7e4f7676a279e35acfa065d8"
+    },
+    "a85.pdf": {
+      "url": "https://www.e-cep.org/upload/pdf/jkps-28-10-989.pdf",
+      "sha256": "79743a10fedb9217e6a80e7a9e063c62fbefa5fc0ac6e620849633a79ecd6b2d"
+    },
+    "jk88.pdf": {
+      "url": "https://www.e-cep.org/upload/pdf/jkps-31-12-1612.pdf",
+      "sha256": "c6da470399ecf7f67a890ad0c1075960a175fa9cfa174239f017b643377abd3a"
+    },
+    "jk93.pdf": {
+      "url": "https://www.e-cep.org/upload/pdf/1993360612-20091003165203.PDF",
+      "sha256": "48b0bd5b0bc10774e02502f324980e0113d631aa454ae94cacfd1e888adcba19"
+    },
+    "co65.pdf": {
+      "url": "https://pubs.usgs.gov/wdr/1965/co-65-2/report.pdf",
+      "sha256": "ca315b81b811d870581ce2f6ed60d49848fbc56f7e094d95aa3e5b8ea0456101"
+    },
+    "ap16.pdf": {
+      "url": "https://ntrs.nasa.gov/api/citations/19720026127/downloads/19720026127.pdf",
+      "sha256": "a0b0914ca8ae0f659991fdfac312fee0b00181048c90af92c20c8c29a550150f"
+    },
+    "jk86.pdf": {
+      "url": "https://www.e-cep.org/upload/pdf/jkps-29-11-1168.pdf",
+      "sha256": "2f5625c0e689807823832cfe60ce5f63fc4bab42570e778fd426d44cbdd1166c"
+    },
+    "jk88b.pdf": {
+      "url": "https://www.e-cep.org/upload/pdf/jkps-31-1-86.pdf",
+      "sha256": "e9964005d1f88863c778a1baf522ed284ae8f30d9e5e3dae05f5634d8bb5cbf5"
+    },
+    "nbs71.pdf": {
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote598.pdf",
+      "sha256": "115e818eb87062c1955bc7d32bf3456eda2dfcc635e6168d768894b1a77b350f"
+    },
+    "jk89.pdf": {
+      "url": "https://www.e-cep.org/upload/pdf/jkps-32-10-1369.pdf",
+      "sha256": "7b0d3d1d87daef3612daa897eac32c332f5f5cad38e13ba065911ea28cb0ac5f"
+    },
+    "tn743.pdf": {
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote743.pdf",
+      "sha256": "e870b59ce73faa9d525157586db8804b68f9d26500546f054d3d73fc231129bc"
+    },
+    "k87a.pdf": {
+      "url": "https://www.e-cep.org/upload/pdf/jkps-30-2-144.pdf",
+      "sha256": "0cf2eca1aff8621a935c162b14ba6f57dde65413ca2952e90149b0c5bb6ace40"
+    },
+    "k87b.pdf": {
+      "url": "https://www.e-cep.org/upload/pdf/jkps-30-11-1201.pdf",
+      "sha256": "4bfc6fbcdd94ea9f3faa4fcb774b0e2324d8fc4ac5b295b87c016780ef4b99f5"
+    },
+    "k87c.pdf": {
+      "url": "https://www.e-cep.org/upload/pdf/jkps-30-4-406.pdf",
+      "sha256": "4300cd2d2287de8a8c4720fb331621a4fca45bb39193f0fef9b01331c2c6f4d3"
+    },
+    "ap17.pdf": {
+      "url": "https://ntrs.nasa.gov/api/citations/19730015117/downloads/19730015117.pdf",
+      "sha256": "198678144d0a2cf6ef31a8e02d0935e3f4d52b1d6dea26de120df810687e4872"
+    },
+    "ne86.pdf": {
+      "url": "https://pubs.usgs.gov/wdr/1986/ne-86-1/report.pdf",
+      "sha256": "2c018a1e7dec6cccb8973209f838ea41267990c17836287f6352a9bf21035731"
+    }
+  },
+  "character_counts": {
+    "url": "https://raw.githubusercontent.com/lovit/sejong_corpus/master/dictionary/tokentable/tokentable.zip",
+    "sha256": "fa1ce410026660a213c6c01320e1e36c9d225c5bac5b629ff736da483c4ae13a"
+  },
+  "index_sha256": {
+    "dense.npz": "f789ee4bbc922701efc44f9545fefa6a3f2adf6805c743d167d62d62b874547d",
+    "counts.tsv": "afc7fd301d24f2e8d0f5750f8d15681eaeed8582dde69e3c002a77617ed1815d"
+  },
+  "external_models": {
+    "kor.traineddata": {
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/kor.traineddata",
+      "sha256": "6b85e11d9bbf07863b97b3523b1b112844c43e713df8b66418a081fd1060b3b2"
+    },
+    "eng.traineddata": {
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/eng.traineddata",
+      "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+    },
+    "kor.onnx": {
+      "url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv5/rec/korean_PP-OCRv5_rec_mobile.onnx",
+      "sha256": "cd6e2ea50f6943ca7271eb8c56a877a5a90720b7047fe9c41a2e541a25773c9b"
+    },
+    "det.onnx": {
+      "url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv5/det/ch_PP-OCRv5_det_mobile.onnx",
+      "sha256": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae"
+    }
+  },
+  "word_counts": {
+    "url": "https://norvig.com/ngrams/count_1w.txt",
+    "sha256": "51df159fd3de12b20e403c108f526e96dbd723d9cabdd5f17955cdc16059e690"
+  }
+}

@@ -1,0 +1,11 @@
+# Keep the benchmark hashes stable on Windows and Unix checkouts.
+/v8/** -text
+/v5cache/** -text
+/v7cache/** -text
+/v8cache/** -text
+/results/** -text
+*.npz binary
+*.pdf binary
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf

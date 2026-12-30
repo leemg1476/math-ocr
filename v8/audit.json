@@ -1,0 +1,28 @@
+{
+  "id": "U6",
+  "page": 40,
+  "field": "DAY 2 / JUL",
+  "original": "33",
+  "corrected": "32",
+  "initial_sha256": "26f7b095ddce162a7054186417dec1556275cae44f28fe1a75c7b87574bd22db",
+  "corrected_sha256": "3d3b14bf08070c42d2cd69d3b4b4770bdb9751894d3e4c65408fb37a5b930db8",
+  "reason": "Manual check against enlarged original during independent scoring. Predictions were not changed.",
+  "methods": {
+    "v72": {
+      "initial_fields": 129,
+      "corrected_fields": 130
+    },
+    "v8": {
+      "initial_fields": 129,
+      "corrected_fields": 130
+    },
+    "tess": {
+      "initial_fields": 3,
+      "corrected_fields": 4
+    },
+    "pp": {
+      "initial_fields": 129,
+      "corrected_fields": 130
+    }
+  }
+}

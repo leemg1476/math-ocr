@@ -1,0 +1,179 @@
+[
+  {
+    "id": "U1",
+    "source": "k87a",
+    "page": 2,
+    "crop": [
+      12,
+      420,
+      1100,
+      473
+    ],
+    "split": "unseen",
+    "source_px": [
+      2025,
+      2923
+    ],
+    "source_ppi": [
+      300.0,
+      300.0
+    ],
+    "input_px": [
+      1100,
+      473
+    ],
+    "sha256_png": "5ea4819e3e4b902d878392838565365ccb65d54655a4e79d6f810a7da291bdff",
+    "sha256_reference": "98cb2765425d745654e4cc58618f73f45913c622741ed5a61a47aaf60d7a3f7f"
+  },
+  {
+    "id": "U2",
+    "source": "k87b",
+    "page": 2,
+    "crop": [
+      60,
+      563,
+      560,
+      522
+    ],
+    "split": "unseen",
+    "source_px": [
+      2011,
+      2911
+    ],
+    "source_ppi": [
+      300.0,
+      300.0
+    ],
+    "input_px": [
+      560,
+      522
+    ],
+    "sha256_png": "5f2182cfbdd8abdb610d9ab1a80c803f919c032cbd6a6bd5bd27b30927ead888",
+    "sha256_reference": "52810684c1b99f4b8b8599caf61fd1bd05ee8085152eea453293daf4715f4866"
+  },
+  {
+    "id": "U3",
+    "source": "k87c",
+    "page": 5,
+    "crop": [
+      112,
+      166,
+      1084,
+      354
+    ],
+    "split": "unseen",
+    "source_px": [
+      2025,
+      2923
+    ],
+    "source_ppi": [
+      300.0,
+      300.0
+    ],
+    "input_px": [
+      1084,
+      354
+    ],
+    "sha256_png": "54e4f510a672bdeb647e95e4f0a76dfefce341342d12747ebcf9c36fac900d2a",
+    "sha256_reference": "3cc573437c9d89f0af055a15d276e8dfa43ab0ecbe1f40327008b543c5b4ac62"
+  },
+  {
+    "id": "U4",
+    "source": "ap17",
+    "page": 22,
+    "crop": [
+      192,
+      972,
+      1077,
+      322
+    ],
+    "split": "unseen",
+    "source_px": [
+      2432,
+      3228
+    ],
+    "source_ppi": [
+      300.0,
+      300.0
+    ],
+    "input_px": [
+      1077,
+      322
+    ],
+    "sha256_png": "ba02e1bdfa8fad69420e0b78a66f0947fe8cf1a2b0816d7d3f9e956da6ece4d3",
+    "sha256_reference": "2c9a0e91cf89dacf8403bf5f4f6e53e53a50a6d211cf1cf1ac8c9ad913351a7d"
+  },
+  {
+    "id": "U5",
+    "source": "ne86",
+    "page": 14,
+    "crop": [
+      220,
+      1194,
+      1098,
+      498
+    ],
+    "split": "unseen",
+    "source_px": [
+      2150,
+      2838
+    ],
+    "source_ppi": [
+      250.08,
+      250.11
+    ],
+    "input_px": [
+      1098,
+      498
+    ],
+    "sha256_png": "67bd5e3edcd8e08081a90a4cfa063a5d5ae565a1b8de27048bf887f248f5cfbc",
+    "sha256_reference": "c6d8f70840c071777e89abdfa61e82940339046b3745b39277052542591f973c"
+  },
+  {
+    "id": "U6",
+    "source": "ne86",
+    "page": 40,
+    "crop": [
+      146,
+      1007,
+      1260,
+      262
+    ],
+    "split": "unseen",
+    "source_px": [
+      2150,
+      2838
+    ],
+    "source_ppi": [
+      250.08,
+      250.11
+    ],
+    "input_px": [
+      1260,
+      262
+    ],
+    "sha256_png": "51a481a4bfa1f7c9ea4164781c945ddcd61749c33916fd96a35e3fbc02fdb79b",
+    "sha256_reference": "3d3b14bf08070c42d2cd69d3b4b4770bdb9751894d3e4c65408fb37a5b930db8"
+  },
+  {
+    "id": "U7",
+    "source": "ap17",
+    "page": 20,
+    "crop": null,
+    "split": "unseen",
+    "source_px": [
+      2456,
+      3241
+    ],
+    "source_ppi": [
+      300.02,
+      300.02
+    ],
+    "input_px": [
+      1474,
+      1945
+    ],
+    "sha256_png": "eceba4a6e23d32e060c85e80d3dc72c959967afd8dc7a415779c2e6c851a452b",
+    "sha256_reference": "180f15d8bf86fbf0b91498a1775a3ab85a27a6f6810777ab52c34b615fd1428a"
+  }
+]

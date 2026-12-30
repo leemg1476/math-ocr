@@ -1,0 +1,5 @@
+numpy==2.3.5
+pillow==13.0.0
+opencv-python-headless==5.1.0.95
+freetype-py==2.5.1
+rapidfuzz==4.0.1
