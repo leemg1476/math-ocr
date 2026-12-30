@@ -1,0 +1,6 @@
+paddlepaddle==3.2.2
+paddleocr==3.8.0
+paddlex[ocr-core]==3.8.0
+numpy==2.3.5
+pillow==13.0.0
+opencv-contrib-python==4.10.0.84

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "J1",
+    "source": "krei2",
+    "publisher": "한국농촌경제연구원",
+    "layout": "유통 연구보고서 목차",
+    "page": 5,
+    "crop": null,
+    "url": "https://repository.krei.re.kr/bitstream/2018.oak/14407/1/%ec%9c%a0%ed%86%b5%20%ec%84%9c%eb%b9%84%ec%8a%a4%ec%8b%9c%ec%9e%a5%20%ea%b0%9c%eb%b0%a9%ec%97%90%20%eb%94%b0%eb%a5%b8%20%eb%86%8d%ec%82%b0%eb%ac%bc%20%ec%9c%a0%ed%86%b5%ec%b2%b4%ea%b3%84%ec%9d%98%20%eb%b3%80%ed%99%94%ec%99%80%20%eb%8c%80%ec%9d%91%eb%b0%a9%ec%95%88.pdf",
+    "source_ppi": [
+      299.9,
+      300.0
+    ],
+    "input_px": [
+      1063,
+      1560
+    ],
+    "sha256_pdf": "57e52948821db4f03ed0298679efe42c7afbb8c7015d689bb7653844f49fd3e0",
+    "sha256_png": "1f3b8e722c17d89ef1d897489b0b4ba5e2c4b76a645f34876841c54a87f31808",
+    "sha256_reference": "bb938c3f552d458bada4c449cadafc110b4a42d5ef1e87d525f10dd807231da4"
+  },
+  {
+    "id": "J2",
+    "source": "survey",
+    "publisher": "한국보건사회연구원",
+    "layout": "보건소 이용 설문지",
+    "page": 151,
+    "crop": null,
+    "url": "https://repository.kihasa.re.kr/bitstream/201002/616/1/1990-06.pdf",
+    "source_ppi": [
+      591.3,
+      594.2
+    ],
+    "input_px": [
+      1108,
+      1650
+    ],
+    "sha256_pdf": "3fba0afb1108bb8daa1099b084dab9b3e928543a74fa1dac81a229d5beef270e",
+    "sha256_png": "b2c19de4cf953d9f719f635c66c4c12e4fe1b1b217dedbc95bf6cb68a3022af0",
+    "sha256_reference": "2f99aadb57df57153a6efd54e772fd4d4944e16888743696b8efbbc27bd6c664"
+  },
+  {
+    "id": "J3",
+    "source": "ford",
+    "publisher": "White House / Ford Library",
+    "layout": "전보 예시의 타자 본문",
+    "page": 43,
+    "crop": [
+      142,
+      340,
+      1242,
+      1108
+    ],
+    "url": "https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/document/0120/4527504.pdf",
+    "source_ppi": [
+      600.0,
+      600.0
+    ],
+    "input_px": [
+      1242,
+      1108
+    ],
+    "sha256_pdf": "da509600d3c650c9ea747a1d2e1d48e935d8e638b4cdf111381302cc5346228b",
+    "sha256_png": "2b1df3db30427c58c0c921af947b9f9c247d0f7f8e465a26319e02edb3eb3131",
+    "sha256_reference": "6fa5139e95338ea032f522f78d064d942232dc4b9162df82be3161c2efd527ec"
+  },
+  {
+    "id": "J4",
+    "source": "recipe",
+    "publisher": "US Navy / ERIC",
+    "layout": "식재료 단위 환산표",
+    "page": 203,
+    "crop": [
+      94,
+      183,
+      1446,
+      882
+    ],
+    "url": "https://files.eric.ed.gov/fulltext/ED096450.pdf",
+    "source_ppi": [
+      300.0,
+      300.0
+    ],
+    "input_px": [
+      1446,
+      882
+    ],
+    "sha256_pdf": "cb60545001b09e9861bf0ffdfc9d4d8b8d1f48fe22b26b0e860f79e347b8e4cd",
+    "sha256_png": "5c808b03358cd55451abfb2e2c90f309be29906c93d107c35255fef6b927e3d4",
+    "sha256_reference": "e6ead44a236b99576ea826116797632f07ea610c24b50c801c305700f1f90e1e"
+  },
+  {
+    "id": "J5",
+    "source": "uspat",
+    "publisher": "USPTO / Google Patents",
+    "layout": "특허 인용 목록",
+    "page": 1,
+    "crop": [
+      183,
+      884,
+      539,
+      347
+    ],
+    "url": "https://patentimages.storage.googleapis.com/b5/b2/ed/b5f6338fcececc/US4214125.pdf",
+    "source_ppi": [
+      300.0,
+      300.0
+    ],
+    "input_px": [
+      539,
+      347
+    ],
+    "sha256_pdf": "cf0ea2bd72caa9f6cc14f37d6db6490881e6fc482498517abb3716b4866faabe",
+    "sha256_png": "dca63847ae00c23557d89bfe0ab52f09669617c82b8d160a6edcca7bebba3e3b",
+    "sha256_reference": "ce4ad7b16ee404f223d783c4b4e2eabea6bb3516dceff4879cf3c54a4d9b9613"
+  },
+  {
+    "id": "J6",
+    "source": "hp",
+    "publisher": "Hewlett-Packard",
+    "layout": "발진기 제품 사양서",
+    "page": 16,
+    "crop": [
+      170,
+      438,
+      391,
+      452
+    ],
+    "url": "https://hparchive.com/Journals/HPJ-1968-12.pdf",
+    "source_ppi": [
+      300.0,
+      300.0
+    ],
+    "input_px": [
+      391,
+      452
+    ],
+    "sha256_pdf": "1bd9fa960f1bba890926fb57ea8a909bae5758da2b0e7d8b896dda9fb7e8bc20",
+    "sha256_png": "1e1d004c80a6a09a7ff963dec517c37858fce080a3e27b25692fc45fe31df9a4",
+    "sha256_reference": "ee6d168cadeb38c8ac8edc21a114e3b6e2ac30b9607ce026982b4b74474aaf47"
+  }
+]

@@ -1,0 +1,746 @@
+﻿version,file,line,kind,expression
+v92,v8/seven.py,13,integer comparison,len(a) > 2
+v92,v8/seven.py,13,integer comparison,nk == 1
+v92,v8/seven.py,13,integer comparison,sum((c.isalpha() for c in new)) > 6
+v92,v8/seven.py,46,float comparison,sum((len(is_kr.findall(s)) for s in lines)) < 0.015 * len(prev)
+v92,v8/seven.py,49,integer comparison,len(is_kr.findall(s)) <= 1
+v92,v8/seven.py,49,integer comparison,"len(re.findall('[a-zA-Z0-9]', s)) >= 3"
+v92,v8/calibrate.py,14,integer comparison,lines[y] > 0
+v92,v8/calibrate.py,15,float comparison,"mask[y, x:r].mean() < 0.73"
+v92,v8/calibrate.py,17,float comparison,"mask[t, x:r].mean() > 0.7"
+v92,v8/calibrate.py,17,integer comparison,0 <= t < len(keep)
+v92,v8/calibrate.py,17,integer comparison,x >= 2
+v92,v8/calibrate.py,23,float comparison,b - y > p * 3.35
+v92,v8/calibrate.py,26,integer comparison,proj[j] != min(proj[j - 2:j + 3])
+v92,v8/calibrate.py,27,float comparison,"proj[j] > 0.46 * min(max(proj[j - f:j]), max(proj[j:j + f]))"
+v92,v8/calibrate.py,29,float comparison,b - z > 1.28 * p
+v92,v8/calibrate.py,29,float comparison,z - points[-2] > 1.28 * p
+v92,v8/calibrate.py,32,float comparison,keep[l:r].any(1).sum() > 0.45 * p
+v92,v8/calibrate.py,50,float comparison,0.54 < h[i] < 1.18
+v92,v8/calibrate.py,50,float comparison,w[i] < 0.65
+v92,v8/calibrate.py,50,integer comparison,0 < i < n - 1
+v92,v8/calibrate.py,52,float comparison,h[i] < 0.56
+v92,v8/calibrate.py,52,float comparison,w[i] < 0.58
+v92,v8/calibrate.py,53,float comparison,h[i] < 0.43
+v92,v8/calibrate.py,53,float comparison,w[i] > 0.6
+v92,v8/calibrate.py,56,float comparison,h[i] > 0.94
+v92,v8/calibrate.py,60,float comparison,h[-1] < 0.97
+v92,v8/calibrate.py,60,float comparison,h[-1] < 1.05
+v92,v8/calibrate.py,60,float comparison,w[-1] > 0.52
+v92,v8/calibrate.py,60,integer comparison,label[-1] == '*'
+v92,v8/calibrate.py,60,integer comparison,label[-1] not in 'oO0'
+v92,v8/calibrate.py,60,integer comparison,v.count(':') >= 2
+v92,v8/calibrate.py,61,float comparison,strength.mean() < 0.16
+v92,v8/calibrate.py,61,integer comparison,n >= 4
+v92,v8/calibrate.py,61,integer comparison,"n in (5, 6, 8, 9)"
+v92,v8/calibrate.py,62,integer comparison,n >= 8
+v92,v8/calibrate.py,64,float comparison,h[u] > 0.46
+v92,v8/calibrate.py,64,float comparison,w[u] < 0.66
+v92,v8/calibrate.py,66,float comparison,strength.mean() < 0.13
+v92,v8/calibrate.py,66,integer comparison,n >= 4
+v92,v8/calibrate.py,67,integer comparison,v.count(':') == 2
+v92,v8/calibrate.py,68,float comparison,strength.mean() < 0.09
+v92,v8/calibrate.py,68,integer comparison,n >= 3
+v92,v8/calibrate.py,80,float comparison,np.max(t - s) < 0.65 * p
+v92,v8/calibrate.py,80,integer comparison,len(path) > 2
+v92,v8/calibrate.py,81,float comparison,r[0] - x[0] < 0.61 * p
+v92,v8/calibrate.py,81,float comparison,t[0] - s[0] < p * 0.43
+v92,v8/calibrate.py,81,integer comparison,len(k) == 1
+v92,v8/calibrate.py,82,integer comparison,len(path) >= 3
+v92,v8/calibrate.py,85,float comparison,r[0] - x[0] > 0.6 * p
+v92,v8/calibrate.py,85,float comparison,t[0] - s[0] < 0.43 * p
+v92,v8/calibrate.py,85,integer comparison,len(path) == 1
+v92,v8/calibrate.py,86,float comparison,t[0] - s[0] > p * 0.88
+v92,v8/calibrate.py,86,integer comparison,len(path) == 1
+v92,v8/calibrate.py,89,integer comparison,len(tokens) < 10
+v92,v8/calibrate.py,89,integer comparison,len(tokens) > 2
+v92,v8/calibrate.py,91,float comparison,a[-1] < 0.36
+v92,v8/calibrate.py,91,integer comparison,a[1] - tokens[i - 1][2] > 2 * p
+v92,v8/calibrate.py,91,integer comparison,i > 0
+v92,v8/calibrate.py,104,float comparison,(r - x)[0] < H * 0.42
+v92,v8/calibrate.py,104,float comparison,(t - s)[0] > H * 0.67
+v92,v8/calibrate.py,104,integer comparison,len(k) == 1
+v92,v8/calibrate.py,105,float comparison,(r - x)[0] > H * 0.53
+v92,v8/calibrate.py,105,float comparison,(t - s)[0] < H * 0.25
+v92,v8/calibrate.py,105,integer comparison,len(k) == 1
+v92,v8/calibrate.py,106,float comparison,x[0] - cand[-1][2] < H * 0.55
+v92,v8/calibrate.py,108,integer comparison,v[0] == '1'
+v92,v8/calibrate.py,112,rewrite call,"re.sub('(?<=\\d)~ +(?=\\d)', '~', v)"
+v92,v8/calibrate.py,113,rewrite call,"re.sub('(?<=[A-Z])[~\\-]{2,}(?=[A-Z])', '—', v)"
+v92,v8/calibrate.py,114,rewrite call,"re.sub('(?<=[a-z]) \\. (?=[A-Z])', ' • ', v)"
+v92,v8/calibrate.py,116,rewrite call,"re.sub('(?<![a-zA-Z])\\[\\)(?=[a-z])', 'D', v)"
+v92,v8/calibrate.py,131,float comparison,sum((len(is_kr.findall(s)) for s in lines)) < 0.015 * len(prev)
+v92,v8/calibrate.py,133,integer comparison,len(is_kr.findall(s)) <= 1
+v92,v8/calibrate.py,133,integer comparison,"len(re.findall('[a-zA-Z0-9]', s)) >= 3"
+v92,v8/calibrate.py,138,integer comparison,len(is_kr.findall(lines[i])) > 1
+v92,v8/calibrate.py,141,rewrite call,"re.sub('(?<=\\d)%\\*(?=\\s|$)', '%,', s0)"
+v92,v8/calibrate.py,142,rewrite call,"re.sub('(?<![a-zA-Z])[nN](?=[~-]\\d)', '11', s0)"
+v92,v8/calibrate.py,143,rewrite call,"re.sub('(?<=[A-Za-z])1(?=[a-z])', 'l', s0)"
+v92,v8/calibrate.py,147,rewrite call,"re.sub('(?<=\\d)%\\*(?=\\s|$)', '%,', lines[i])"
+v92,v8/calibrate.py,148,float comparison,"len(re.sub('[~—_ .-]', '', lines[i])) < 0.14 * len(lines[i])"
+v92,v8/calibrate.py,148,integer comparison,len(lines[i]) > 12
+v92,v8/calibrate.py,148,rewrite call,"re.sub('[~—_ .-]', '', lines[i])"
+v92,v8/calibrate.py,151,integer comparison,i + 1 not in details
+v92,v8/calibrate.py,151,integer comparison,len(details[i]) < 3
+v92,v8/calibrate.py,155,float comparison,mid.max() - mid.min() < H * 0.65
+v92,v8/calibrate.py,156,float comparison,c[-1] < mid.max() - H * 0.55
+v92,v8/calibrate.py,158,integer comparison,len(rest) < 2
+v92,v8/calibrate.py,158,integer comparison,rest[-1][1] > first[-1][2]
+v92,v8/calibrate.py,158,integer comparison,rest[0][2] < first[0][1]
+v92,v8/calibrate.py,159,integer comparison,c[2] < rest[-1][1]
+v92,v8/calibrate.py,159,integer comparison,rest[0][2] < c[1]
+v92,v8/region.py,16,rewrite call,"mm[3].translate(str.maketrans('OlI', '011'))"
+v92,v8/region.py,20,float comparison,t[i] - s[i] > 0.32 * H
+v92,v8/region.py,21,float comparison,(r - x)[0] < H * 0.42
+v92,v8/region.py,21,float comparison,(t - s)[0] > H * 0.67
+v92,v8/region.py,21,integer comparison,len(k) == 1
+v92,v8/region.py,22,float comparison,(r - x)[0] > H * 0.53
+v92,v8/region.py,22,float comparison,(t - s)[0] < H * 0.25
+v92,v8/region.py,22,integer comparison,len(k) == 1
+v92,v8/region.py,23,float comparison,x[0] - cand[-1][2] < H * 0.55
+v92,v8/region.py,25,integer comparison,v[0] == '1'
+v92,v8/region.py,29,rewrite call,"re.sub('(?<=\\d)~ +(?=\\d)', '~', v)"
+v92,v8/region.py,30,rewrite call,"re.sub('(?<=[A-Z])[~\\-]{2,}(?=[A-Z])', '—', v)"
+v92,v8/region.py,31,rewrite call,"re.sub('(?<=[a-z]) \\. (?=[A-Z])', ' • ', v)"
+v92,v8/region.py,33,rewrite call,"re.sub('(?<![a-zA-Z])\\[\\)(?=[a-z])', 'D', v)"
+v92,v8/region.py,43,integer comparison,len(groups) >= 9
+v92,v8/region.py,48,integer comparison,nxt - prev < 6 * H
+v92,v8/region.py,50,float comparison,abs(u - v) < 0.085 * p
+v92,v8/region.py,54,integer comparison,a < 120
+v92,v8/region.py,56,float comparison,dark.mean(1) > 0.62
+v92,v8/region.py,57,float comparison,x > 0.92 * len(a)
+v92,v8/region.py,58,float comparison,dark.mean(0) > 0.46
+v92,v8/region.py,59,float comparison,x > 0.96 * a.shape[1]
+v92,v8/region.py,60,integer comparison,right < a.shape[1]
+v92,v8/region.py,66,integer comparison,len(chunks) == 2
+v92,v8/region.py,74,float comparison,sum((len(is_kr.findall(s)) for s in lines)) < 0.015 * len(prev)
+v92,v8/region.py,76,integer comparison,len(is_kr.findall(s)) <= 1
+v92,v8/region.py,76,integer comparison,"len(re.findall('[a-zA-Z0-9]', s)) >= 3"
+v92,v8/region.py,81,integer comparison,len(is_kr.findall(lines[i])) > 1
+v92,v8/region.py,84,rewrite call,"re.sub('(?<=\\d)%\\*(?=\\s|$)', '%,', s0)"
+v92,v8/region.py,85,rewrite call,"re.sub('(?<![a-zA-Z])[nN](?=[~-]\\d)', '11', s0)"
+v92,v8/region.py,86,rewrite call,"re.sub('(?<=[A-Za-z])1(?=[a-z])', 'l', s0)"
+v92,v8/region.py,90,rewrite call,"re.sub('(?<=\\d)%\\*(?=\\s|$)', '%,', lines[i])"
+v92,v8/region.py,91,float comparison,"len(re.sub('[~—_ .-]', '', lines[i])) < 0.32 * len(lines[i])"
+v92,v8/region.py,91,integer comparison,len(lines[i]) > 12
+v92,v8/region.py,91,rewrite call,"re.sub('[~—_ .-]', '', lines[i])"
+v92,v8/region.py,94,integer comparison,i + 1 not in details
+v92,v8/region.py,94,integer comparison,len(details[i]) < 3
+v92,v8/region.py,98,float comparison,mid.max() - mid.min() < H * 0.65
+v92,v8/region.py,99,float comparison,c[-1] < mid.max() - H * 0.55
+v92,v8/region.py,101,integer comparison,len(rest) < 2
+v92,v8/region.py,101,integer comparison,rest[-1][1] > first[-1][2]
+v92,v8/region.py,101,integer comparison,rest[0][2] < first[0][1]
+v92,v8/region.py,102,integer comparison,c[2] < rest[-1][1]
+v92,v8/region.py,102,integer comparison,rest[0][2] < c[1]
+v92,v8/gridocr.py,11,integer comparison,len(s) > 3
+v92,v8/gridocr.py,12,rewrite call,"s.replace(' ', '')"
+v92,v8/gridocr.py,12,rewrite call,"s.replace(' ', '')"
+v92,v8/gridocr.py,26,integer comparison,op != 1
+v92,v8/gridocr.py,26,integer comparison,op != 2
+v92,v8/gridocr.py,33,rewrite call,"re.sub('(?<=\\d)\\s+~\\s+(?=\\d)', ' - ', s)"
+v92,v8/gridocr.py,34,rewrite call,"re.sub('(?<=\\d)\\.\\(', ' (', s)"
+v92,v8/gridocr.py,35,rewrite call,"re.sub('(?<=\\d)\\(\\)(?=$| )', '0', s)"
+v92,v8/gridocr.py,36,rewrite call,"re.sub('(?<=\\d)\\s+(?=,\\d{3})', '', s)"
+v92,v8/gridocr.py,44,integer comparison,len(o.s) <= 2
+v92,v8/gridocr.py,46,float comparison,bottom - top < 0.31 * l.H
+v92,v8/gridocr.py,46,float comparison,w < l.H * 0.61
+v92,v8/gridocr.py,47,float comparison,o.x <= l.H * 1.2
+v92,v8/gridocr.py,47,float comparison,w < l.H * 0.33
+v92,v8/gridocr.py,48,float comparison,abs(x - o.r) < l.H * 0.6
+v92,v8/gridocr.py,48,float comparison,w < 0.45 * l.H
+v92,v8/gridocr.py,49,float comparison,bottom - top < 0.15 * l.H
+v92,v8/gridocr.py,49,float comparison,w < 0.51 * l.H
+v92,v8/gridocr.py,61,integer comparison,"len(re.findall('\\b\\d+,\\d{3}\\b', near)) >= 2"
+v92,v8/gridocr.py,62,rewrite call,"re.sub('\\b(\\d+)\\. ?(\\d{3})(?!\\d)', '\\1,\\2', txt)"
+v92,v8/gridocr.py,63,rewrite call,"re.sub('\\b(\\d+), +(\\d{3})(?!\\d)', '\\1,\\2', txt)"
+v92,v8/gridocr.py,64,integer comparison,near.count('±') >= 2
+v92,v8/gridocr.py,65,rewrite call,"re.sub('(?<=\\d)( *)[+t*]( *)(?=\\d)', '\\1±\\2', txt)"
+v92,v8/gridocr.py,87,float comparison,max(num[ids[z.start() + z[0].index('±')]]) > 0.22
+v92,v8/gridocr.py,90,float comparison,path[mm.end() - 1][0][3] - path[mm.end() - 1][0][1] < 0.77 * l.H
+v92,v8/gridocr.py,92,integer comparison,k >= 0
+v92,v8/gridocr.py,94,integer comparison,'.' in z[0]
+v92,v8/gridocr.py,95,rewrite call,"old.replace(z[0].replace('.', ''), z[0])"
+v92,v8/gridocr.py,95,rewrite call,"z[0].replace('.', '')"
+v92,v8/gridocr.py,96,rewrite call,"re.sub(re.escape(z[0][:-1]) + '[^0-9(% ](?=\\))', z[0], old)"
+v92,v8/gridocr.py,101,rewrite call,"re.sub('\\b' + prefix + '-[A-Z0-9]{' + str(len(z)) + '}\\b', prefix + '-' + z, old)"
+v92,v8/gridocr.py,103,rewrite call,"re.sub('\\[\\d+(?=[., ]|$)', raw, old)"
+v92,v8/gridocr.py,105,rewrite call,"re.match('^[lI0-9]+~[lI0-9]+', raw)[0].replace('l', '1')"
+v92,v8/gridocr.py,105,rewrite call,"re.match('^[lI0-9]+~[lI0-9]+', raw)[0].replace('l', '1').replace('I', '1')"
+v92,v8/gridocr.py,106,rewrite call,"a0.replace('~', '-')"
+v92,v8/gridocr.py,106,rewrite call,"old.replace(a0.replace('~', '-'), a0)"
+v92,v8/gridocr.py,108,rewrite call,"re.sub(re.escape(unit[1].replace(',', '.')) + '/[A-Za-z.,/3³]{1,8}', unit[1] + '/' + unit[2] + '³', old)"
+v92,v8/gridocr.py,108,rewrite call,"unit[1].replace(',', '.')"
+v92,v8/gridocr.py,111,rewrite call,"old.replace(x + y[:2], x + '.' + y[:2])"
+v92,v8/gridocr.py,118,integer comparison,z[0][0] == '('
+v92,v8/gridocr.py,124,integer comparison,j >= 0
+v92,v8/gridocr.py,124,integer comparison,k - j - len(x) <= 2
+v92,v8/gridocr.py,126,rewrite call,"a0.replace(',', '.')"
+v92,v8/gridocr.py,126,rewrite call,"a0.replace(',', '.')"
+v92,v8/gridocr.py,126,rewrite call,"old.replace(a0.replace(',', '.'), a0)"
+v92,v8/gridocr.py,128,rewrite call,"a0.split('~')[1].replace(',', '.')"
+v92,v8/gridocr.py,129,integer comparison,p < 0
+v92,v8/gridocr.py,130,integer comparison,p > 0
+v92,v8/gridocr.py,132,integer comparison,p - j <= 8
+v92,v8/gridocr.py,146,integer comparison,"len(tail.replace(' ', '')) <= len(z[0]) + 1"
+v92,v8/gridocr.py,146,rewrite call,"tail.replace(' ', '')"
+v92,v8/gridocr.py,147,rewrite call,"re.sub('(\\d+\\.\\d+):(\\d)(?=[가-힣])', '\\1 : \\2', old)"
+v92,v8/gridocr.py,148,rewrite call,"re.sub('(\\d+):(\\d+)', '\\1 : \\2', old)"
+v92,v8/gridocr.py,152,integer comparison,nd(new) >= 3
+v92,v8/gridocr.py,155,integer comparison,b1[0].count('±') >= 1
+v92,v8/gridocr.py,155,integer comparison,"nd(b1[0]) >= max(3, nd(old) - 2)"
+v92,v8/gridocr.py,156,integer comparison,a1.start() <= b1.start() + 2
+v92,v8/gridocr.py,159,integer comparison,len(pre) <= 3
+v92,v8/gridocr.py,161,integer comparison,old.count(':') >= 1
+v92,v8/gridocr.py,161,rewrite call,"re.sub('(?<=\\d)>(?=\\d{2}\\b)', ':', old)"
+v92,v8/gridocr.py,164,integer comparison,nd(new) >= 4
+v92,v8/gridocr.py,166,integer comparison,"x.lstrip('t+-*').replace(',', '.') == y[1:]"
+v92,v8/gridocr.py,166,rewrite call,"x.lstrip('t+-*').replace(',', '.')"
+v92,v8/gridocr.py,170,integer comparison,nd(new) >= 4
+v92,v8/gridocr.py,171,integer comparison,nd(new) < 1
+v92,v8/gridocr.py,176,integer comparison,len(numeric_fields_in_line(old)) <= 1
+v92,v8/gridocr.py,178,float comparison,nd(new) < nd(old) * 0.74
+v92,v8/gridocr.py,182,integer comparison,i + 1 < len(s)
+v92,v8/gridocr.py,182,integer comparison,i > 0
+v92,v8/gridocr.py,183,integer comparison,i + 1 < len(s)
+v92,v8/gridocr.py,185,integer comparison,len(p) <= 2
+v92,v8/gridocr.py,185,integer comparison,nd(p) > 0
+v92,v8/gridocr.py,186,integer comparison,q[-1] != p[-1]
+v92,v8/gridocr.py,187,integer comparison,nd(new) < 4
+v92,v8/gridocr.py,189,rewrite call,"p.replace('.', ',')"
+v92,v8/gridocr.py,189,rewrite call,"q.replace('.', ',')"
+v92,v8/gridocr.py,195,integer comparison,nd(q) < nd(p) - 1
+v92,v8/gridocr.py,197,integer comparison,p[-3:] == q[-3:]
+v92,v8/gridocr.py,197,integer comparison,p[0] == q[0]
+v92,v8/gridocr.py,201,integer comparison,len(p) == len(q) == 1
+v92,v8/gridocr.py,204,integer comparison,len(s) >= 3
+v92,v8/gridocr.py,204,integer comparison,nd(new) >= 4
+v92,v8/gridocr.py,204,integer comparison,sum((c.isalpha() for c in new)) <= 2
+v92,v8/gridocr.py,214,integer comparison,h >= 3 * H
+v92,v8/gridocr.py,214,integer comparison,x > 5
+v92,v8/gridocr.py,216,float comparison,"sum((y - 2 <= 0.5 * (l.lo + l.hi) <= y + h + 2 for x, y, w, h in vertical)) >= 3"
+v92,v8/gridocr.py,216,float comparison,y - 2 <= 0.5 * (l.lo + l.hi) <= y + h + 2
+v92,v8/gridocr.py,218,integer comparison,l.H > 11
+v92,v8/gridocr.py,219,float comparison,"abs(l.H / max(1, meta.get('pitch', 0)) - 1.45) < 0.105"
+v92,v8/gridocr.py,219,integer comparison,nd(s) < 6
+v92,v8/gridocr.py,219,integer comparison,s.count('.') >= 3
+v92,v8/gridocr.py,220,integer comparison,nd(s) >= 4
+v92,v8/gridocr.py,226,integer comparison,len(raw[i]) <= 3
+v92,v8/gridocr.py,230,integer comparison,len(s) > 5
+v92,v8/gridocr.py,230,integer comparison,nd(s) > 2
+v92,v8/gridocr.py,240,integer comparison,h < 700
+v92,v8/gridocr.py,240,integer comparison,w < 750
+v92,v8/gridocr.py,243,float comparison,"img[:, :int(w * 0.18)] < 145"
+v92,v8/gridocr.py,245,float comparison,v[:int(w * 0.06)] > 0.075 * h
+v92,v8/gridocr.py,246,integer comparison,len(high) < 3
+v92,v8/gridocr.py,247,float comparison,v < 0.006 * h
+v92,v8/gridocr.py,248,float comparison,L < 0.08 * w
+v92,v8/gridocr.py,248,float comparison,R - L > 0.028 * w
+v92,v8/gridocr.py,261,float comparison,old.count(':') > len(old.splitlines()) * 0.85
+v92,v8/gridocr.py,261,integer comparison,self.info['pitch'] > 10
+v92,v8/gridocr.py,262,float comparison,old.count(':') > len(old.splitlines()) * 0.8
+v92,v8/gridocr.py,262,integer comparison,self.info['pitch'] < 10
+v92,v8/gridocr.py,263,rewrite call,"re.sub('(?<=\\d)>(?=\\d{2}\\b)', ':', old)"
+v92,v8/gridocr.py,264,float comparison,sum((c.isdigit() for c in old)) < len(old) * 0.05
+v92,v8/gridocr.py,264,integer comparison,len(old) > 1200
+v92,v8/gridocr.py,265,float comparison,nd(old) < 0.09 * len(old)
+v92,v8/gridocr.py,265,float comparison,sum((len(is_kr.findall(x)) for x in old.splitlines())) > 0.28 * len(old)
+v92,v8/gridocr.py,265,integer comparison,nd(old) < 6
+v92,v8/joint.py,23,rewrite call,"re.sub('\\d+', '#', self.s)"
+v92,v8/joint.py,54,float comparison,h > H * 1.85
+v92,v8/joint.py,55,float comparison,h < H * 0.44
+v92,v8/joint.py,57,float comparison,r - x < 0.79 * h
+v92,v8/joint.py,58,float comparison,small < 0.29 * len(boxes)
+v92,v8/joint.py,58,integer comparison,len(boxes) > 11
+v92,v8/joint.py,59,integer comparison,len(boxes) > 180
+v92,v8/joint.py,63,integer comparison,n > 76
+v92,v8/joint.py,84,float comparison,t - s >= 0.7 * H
+v92,v8/joint.py,111,float comparison,dy < -0.12
+v92,v8/joint.py,111,float comparison,dy > -0.16
+v92,v8/joint.py,111,float comparison,dy > 0.045
+v92,v8/joint.py,111,float comparison,h < 0.18
+v92,v8/joint.py,111,float comparison,h < 0.33
+v92,v8/joint.py,111,float comparison,h < 0.58
+v92,v8/joint.py,111,float comparison,h >= 0.3
+v92,v8/joint.py,111,float comparison,w < 0.35
+v92,v8/joint.py,111,float comparison,w < 0.38
+v92,v8/joint.py,111,float comparison,w > 0.36
+v92,v8/joint.py,113,float comparison,h > 0.6
+v92,v8/joint.py,113,float comparison,w > 0.5
+v92,v8/joint.py,124,float comparison,cut > 0.08
+v92,v8/joint.py,125,float comparison,h > 0.53
+v92,v8/joint.py,125,float comparison,w < 0.16
+v92,v8/joint.py,127,float comparison,h > 0.55
+v92,v8/joint.py,128,float comparison,h < 0.54
+v92,v8/joint.py,130,integer comparison,gain > D[j][0]
+v92,v8/joint.py,138,float comparison,b[3] - b[1] < 0.48 * H
+v92,v8/joint.py,140,float comparison,generic[k] - high[k] > 0.23
+v92,v8/joint.py,142,float comparison,sum((c.isdigit() for c in s)) >= len(s) * 0.6
+v92,v8/joint.py,142,integer comparison,len(s) >= 3
+v92,v8/joint.py,143,float comparison,sum((c.isdigit() for c in s)) < len(s) * 0.42
+v92,v8/joint.py,163,integer comparison,sum((c.isalpha() for c in text)) >= 2
+v92,v8/joint.py,170,float comparison,gap >= 0.31
+v92,v8/joint.py,183,float comparison,o.q > -0.1
+v92,v8/joint.py,189,float comparison,o.q < -0.12
+v92,v8/joint.py,191,float comparison,gap > 0.76
+v92,v8/joint.py,193,integer comparison,"s[-1] in ',.:'"
+v92,v8/joint.py,193,integer comparison,"t[0] in ',.'"
+v92,v8/joint.py,194,float comparison,gap < 0.53
+v92,v8/joint.py,194,integer comparison,s[-1] == '1'
+v92,v8/joint.py,194,integer comparison,t[0] == '1'
+v92,v8/joint.py,195,float comparison,gap < 0.52
+v92,v8/joint.py,198,float comparison,gap > 0.35
+v92,v8/joint.py,209,integer comparison,len(o.s) > 18
+v92,v8/joint.py,228,float comparison,abs(xx - x) > 0.36 * l.H
+v92,v8/joint.py,228,integer comparison,abs(ll.lo - l.lo) > H * 14
+v92,v8/joint.py,236,integer comparison,i > 0
+v92,v8/joint.py,237,float comparison,o.r - o.x < 0.26 * l.H
+v92,v8/joint.py,240,integer comparison,reward + dp[i][0] > dp[j][0]
+v92,v8/joint.py,245,integer comparison,l.hi - l.lo > 2 * H
+v92,v8/joint.py,252,integer comparison,a[0] in lines
+v92,v8/joint.py,265,float comparison,sum((lines[k].Q for k in kids)) - 0.12 * (len(kids) - 1) > lines[whole].Q
+v92,v8/joint.py,265,integer comparison,len(kids) >= 2
+v92,v8/tableprep.py,12,integer comparison,len(xs) < 12
+v92,v8/tableprep.py,21,float comparison,abs(angle) > 0.035
+v92,v8/tableprep.py,36,float comparison,"width > max(14, 0.065 * length)"
+v92,v8/tableprep.py,36,integer comparison,length < 1
+v92,v8/tableprep.py,37,integer comparison,width < 6
+v92,v8/tableprep.py,39,integer comparison,length > 55
+v92,v8/tableprep.py,40,integer comparison,"cv2.dilate(mask, kernel(5, 3)) > 0"
+v92,v8/tableprep.py,42,float comparison,"stats[:, 2] < w * 0.65"
+v92,v8/tableprep.py,42,float comparison,"stats[:, 3] < max(h * 0.47, 48)"
+v92,v8/tableprep.py,42,integer comparison,"stats[:, 4] >= 2"
+v92,v8/tableprep.py,45,integer comparison,"max(a, b) > max(28, 5 * min(a, b))"
+v92,v8/tableprep.py,45,integer comparison,"min(x, y, w - x - a, h - y - b) < 4"
+v92,v8/tableprep.py,47,integer comparison,"stats[:, 2] >= 3"
+v92,v8/tableprep.py,47,integer comparison,"stats[:, 3] < 42"
+v92,v8/tableprep.py,47,integer comparison,"stats[:, 3] >= 6"
+v92,v8/tableprep.py,55,float comparison,"profile >= np.maximum(2, 0.023 * neigh)"
+v92,v8/tableprep.py,58,float comparison,"min(b - y, groups[-1][1] - groups[-1][0]) < 0.4 * H"
+v92,v8/tableprep.py,58,float comparison,"y - groups[-1][1] <= max(1, 0.17 * H)"
+v92,v8/tableprep.py,60,float comparison,"b - y >= max(5, H * 0.35)"
+v92,v8/tableprep.py,60,integer comparison,profile[y:b].sum() >= 18
+v92,v8/tableprep.py,65,integer comparison,i + 1 < len(groups)
+v92,v8/tableprep.py,67,float comparison,b - y >= 1.43 * H
+v92,v8/tableprep.py,69,integer comparison,q[k] < q[k + 1]
+v92,v8/tableprep.py,69,integer comparison,q[k] <= q[k - 1]
+v92,v8/tableprep.py,70,float comparison,"q[k] < 0.52 * min(q[k - f:k].max(), q[k + 1:k + f + 1].max())"
+v92,v8/tableprep.py,73,float comparison,"min([abs(k - a) for a in cuts] + [k, len(q) - k]) >= H * 0.6"
+v92,v8/readlatin.py,19,float comparison,h < 0.89
+v92,v8/readlatin.py,19,integer comparison,i != 0
+v92,v8/readlatin.py,20,float comparison,cut > 0.085
+v92,v8/readlatin.py,21,float comparison,h < 1.48
+v92,v8/readlatin.py,21,float comparison,h > 0.48
+v92,v8/readlatin.py,23,float comparison,w < 0.15
+v92,v8/readlatin.py,24,float comparison,w > 0.84
+v92,v8/readlatin.py,26,float comparison,w < 0.36
+v92,v8/readlatin.py,27,float comparison,h > 0.92
+v92,v8/readlatin.py,27,float comparison,w > 0.73
+v92,v8/readlatin.py,29,float comparison,h < 0.12
+v92,v8/readlatin.py,29,float comparison,w < 0.15
+v92,v8/readlatin.py,30,float comparison,h < 0.22
+v92,v8/readlatin.py,30,float comparison,w > 0.31
+v92,v8/readlatin.py,31,float comparison,h < 0.47
+v92,v8/readlatin.py,32,float comparison,(s - y) / H < 0.6
+v92,v8/readlatin.py,32,float comparison,(t - y) / H > 0.37
+v92,v8/readlatin.py,32,float comparison,h < 0.46
+v92,v8/readlatin.py,32,float comparison,w < 0.33
+v92,v8/readlatin.py,35,integer comparison,value > d[j][0]
+v92,v8/readlatin.py,48,float comparison,support[i] < -0.095
+v92,v8/readlatin.py,50,float comparison,h[i] < 0.34
+v92,v8/readlatin.py,50,float comparison,w[i] > 0.4
+v92,v8/readlatin.py,51,float comparison,h[i] < 0.46
+v92,v8/readlatin.py,51,float comparison,w[i] < 0.5
+v92,v8/readlatin.py,52,float comparison,h[i] > 0.39
+v92,v8/readlatin.py,52,float comparison,h[i] > 1.46 * w[i]
+v92,v8/readlatin.py,54,float comparison,w[i] < 0.53
+v92,v8/readlatin.py,57,float comparison,sum(support) < -(0.055 * len(lab) + 0.036)
+v92,v8/readlatin.py,58,integer comparison,sum((c.isdigit() or c in 'oOTlI' for c in lab)) == 0
+v92,v8/readlatin.py,59,integer comparison,len(lab) <= 2
+v92,v8/readlatin.py,60,integer comparison,'(' in z[1:]
+v92,v8/readlatin.py,61,integer comparison,lab[-1] == '*'
+v92,v8/readlatin.py,62,integer comparison,lab[-1] == '~'
+v92,v8/readlatin.py,62,integer comparison,len(z) > 1
+v92,v8/readlatin.py,62,integer comparison,z.count('.') == 1
+v92,v8/readlatin.py,62,integer comparison,z[-1] == '.'
+v92,v8/readlatin.py,63,integer comparison,'.' in z[:-1]
+v92,v8/readlatin.py,63,integer comparison,len(z) > 2
+v92,v8/readlatin.py,73,float comparison,h[i] < 0.48
+v92,v8/readlatin.py,73,float comparison,w[i] > 0.39
+v92,v8/readlatin.py,74,float comparison,w[i] > 1.2
+v92,v8/readlatin.py,75,float comparison,h[i] > 0.14
+v92,v8/readlatin.py,75,float comparison,w[i] > 0.65
+v92,v8/readlatin.py,77,float comparison,h[i] < 0.43
+v92,v8/readlatin.py,77,float comparison,w[i] < 0.48
+v92,v8/readlatin.py,78,float comparison,center[i] < cap * 0.53
+v92,v8/readlatin.py,78,float comparison,h[i] > 0.33
+v92,v8/readlatin.py,78,float comparison,h[i] > w[i] * 1.19
+v92,v8/readlatin.py,82,rewrite call,"base[0].replace('T', '7')"
+v92,v8/readlatin.py,82,rewrite call,"base[2:-2].upper().replace('L', 'I')"
+v92,v8/readlatin.py,82,rewrite call,"base[2:-2].upper().replace('L', 'I').replace('1', 'I')"
+v92,v8/readlatin.py,83,float comparison,h[-1] < 0.79
+v92,v8/readlatin.py,83,float comparison,w[-1] > 0.43
+v92,v8/readlatin.py,83,integer comparison,base.count(':') >= 2
+v92,v8/readlatin.py,83,integer comparison,lab[-1] not in 'oO0'
+v92,v8/readlatin.py,83,integer comparison,len(base) > 5
+v92,v8/readlatin.py,85,float comparison,h[0] < 0.72
+v92,v8/readlatin.py,85,float comparison,s[0] - y < 0.35 * cap
+v92,v8/readlatin.py,85,float comparison,w[0] > 0.4
+v92,v8/readlatin.py,85,integer comparison,lab[0] in '*#+'
+v92,v8/readlatin.py,85,integer comparison,len(base) > 3
+v92,v8/readlatin.py,87,float comparison,(t[1] - y) / cap < 1.03
+v92,v8/readlatin.py,87,float comparison,h[1] < 0.25
+v92,v8/readlatin.py,87,float comparison,w[1] > 0.29
+v92,v8/readlatin.py,87,integer comparison,base[0] in 'Il'
+v92,v8/readlatin.py,87,integer comparison,len(base) > 4
+v92,v8/readlatin.py,91,integer comparison,len(base) == 1
+v92,v8/readlatin.py,92,integer comparison,len(base) == 1
+v92,v8/readlatin.py,111,float comparison,h[i] > 0.68
+v92,v8/readlatin.py,111,float comparison,orig[i] - best[i] > 0.16
+v92,v8/readlatin.py,111,integer comparison,i == 0
+v92,v8/readlatin.py,111,integer comparison,i == len(base) - 1
+v92,v8/readlatin.py,112,float comparison,h[i] > 0.62
+v92,v8/readlatin.py,114,float comparison,h[i] < 0.63
+v92,v8/readlatin.py,115,float comparison,h[i] < 0.42
+v92,v8/readlatin.py,118,float comparison,h[i] > 0.8
+v92,v8/readlatin.py,118,float comparison,raw[letters[0]].max() > 0.43
+v92,v8/readlatin.py,118,integer comparison,base[-1] == ')'
+v92,v8/readlatin.py,118,integer comparison,base[0] == '('
+v92,v8/readlatin.py,118,integer comparison,len(base) >= 4
+v92,v8/readlatin.py,118,integer comparison,len(letters) >= 3
+v92,v8/readlatin.py,125,float comparison,(h[letters] > 0.68).mean() > 0.85
+v92,v8/readlatin.py,125,float comparison,(h[letters] > 0.83).mean() > 0.77
+v92,v8/readlatin.py,125,float comparison,h[letters] > 0.68
+v92,v8/readlatin.py,125,float comparison,h[letters] > 0.83
+v92,v8/readlatin.py,125,float comparison,np.sum(raw[letters].max(1) - lower[letters].max(1)) > 0.02 * len(top)
+v92,v8/readlatin.py,125,float comparison,np.sum(up - lo) > 0.017 * len(top)
+v92,v8/readlatin.py,125,integer comparison,len(top) >= 2
+v92,v8/readlatin.py,125,integer comparison,len(top) >= 4
+v92,v8/readlatin.py,126,float comparison,lo[-1] - up[-1] > 0.14
+v92,v8/readlatin.py,126,integer comparison,len(top) == 2
+v92,v8/readlatin.py,127,float comparison,h[letters] < 0.83
+v92,v8/readlatin.py,127,float comparison,sum((c.islower() for c in base)) > 0.53 * len(base)
+v92,v8/readlatin.py,127,float comparison,sum(h[letters] < 0.83) >= 2
+v92,v8/readlatin.py,131,float comparison,h[letters[0]] > 0.84
+v92,v8/readlatin.py,131,float comparison,up[0] - 0.04 > lo[0]
+v92,v8/readlatin.py,131,float comparison,up[0] >= lo[0] - 0.03
+v92,v8/readlatin.py,134,integer comparison,letters[i] + 1 != letters[i + 1]
+v92,v8/readlatin.py,135,integer comparison,len(letters) >= 2
+v92,v8/readlatin.py,140,float comparison,cost.max() < 0.61
+v92,v8/readlatin.py,140,float comparison,cost.sum() < 0.205 + 0.045 * len(letters) + 0.021 * (freq - 15)
+v92,v8/readlatin.py,143,float comparison,h[i] > 0.84
+v92,v8/readlatin.py,143,float comparison,up[0] > lo[0] + 0.035
+v92,v8/readlatin.py,143,float comparison,up[0] >= lo[0] - 0.03
+v92,v8/readlatin.py,143,integer comparison,a[0] not in ix('BDFHIKLT')
+v92,v8/readlatin.py,143,integer comparison,j == 0
+v92,v8/readlatin.py,144,float comparison,h[i] > 1.11
+v92,v8/readlatin.py,144,float comparison,s[i] - y > cap * 0.39
+v92,v8/readlatin.py,144,integer comparison,a[0] == 9
+v92,v8/readlatin.py,144,integer comparison,"a[0] in (15, 9, 6, 24)"
+v92,v8/readlatin.py,144,integer comparison,j == 0
+v92,v8/readlatin.py,147,float comparison,"S[i, CH.index(c)] > 0.43"
+v92,v8/readlatin.py,147,float comparison,h[i] > 0.92
+v92,v8/readlatin.py,148,float comparison,h[-1] > 0.42
+v92,v8/readlatin.py,148,float comparison,t[-1] > np.median(t) + cap * 0.12
+v92,v8/readlatin.py,151,rewrite call,"re.sub('\\(\\)(?=[a-zA-Z])', 'O' if result.startswith('()') or capitals else 'o', result)"
+v92,v8/readlatin.py,152,float comparison,h[-1] < 0.75
+v92,v8/readlatin.py,152,integer comparison,len(base) > 4
+v92,v8/readlatin.py,154,float comparison,h[j - 1] < 0.68
+v92,v8/readlatin.py,154,float comparison,h[j - 1] < 0.69
+v92,v8/readlatin.py,154,integer comparison,base[j - 1] in '0lI123456789'
+v92,v8/readlatin.py,154,integer comparison,base[j - 1] in 'oO'
+v92,v8/readlatin.py,154,integer comparison,j > 2
+v92,v8/readlatin.py,155,integer comparison,j < len(base) - 1
+v92,v8/readlatin.py,168,integer comparison,i == len(cand) - 1
+v92,v8/readlatin.py,170,rewrite call,"re.sub('(?<=\\d)~ +(?=\\d)', '~', line)"
+v92,v8/readlatin.py,171,rewrite call,"re.sub('(?<=[A-Z])[~\\-]{2,}(?=[A-Z])', '—', line)"
+v92,v8/readlatin.py,172,rewrite call,"re.sub('(?<=[a-z]) \\. (?=[A-Z])', ' • ', line)"
+v92,v9/columns.py,55,integer comparison,nd(txt) < 2
+v92,v9/columns.py,59,float comparison,0.66 * H < b[3] - b[1] < 1.27 * H
+v92,v9/columns.py,65,integer comparison,j + 1 == len(g)
+v92,v9/columns.py,69,float comparison,right > 1.05
+v92,v9/columns.py,71,float comparison,left < 1.12
+v92,v9/columns.py,73,integer comparison,txt[j + 1] == '.'
+v92,v9/columns.py,79,float comparison,b - y < 0.65 * H
+v92,v9/columns.py,80,float comparison,r - x < 0.5 * H
+v92,v9/columns.py,86,float comparison,0.35 < (r - x) / H < 1.32
+v92,v9/columns.py,87,float comparison,0.32 < (b - y) / H < 1.58
+v92,v9/columns.py,94,float comparison,g[k][1][0] - g[k - 1][1][2] > 0.5 * H
+v92,v9/columns.py,122,integer comparison,m.pos - cols[-1][0].pos > (policy.sign_width if role != 'sep' else policy.decimal_width) * m.h
+v92,v9/columns.py,127,integer comparison,len(set((q.row for q in c))) >= 2
+v92,v9/columns.py,159,integer comparison,n < 2
+v92,v9/columns.py,171,integer comparison,precision != 3
+v92,v9/columns.py,191,integer comparison,m.gap[1] > policy.padded_gap
+v92,v9/columns.py,202,integer comparison,min(cut.shape) < 4
+v92,v9/columns.py,204,float comparison,"cut > max(32, 0.45 * cut.max())"
+v92,v9/columns.py,207,float comparison,h >= 0.36 * (b - y)
+v92,v9/columns.py,207,integer comparison,0 < u
+v92,v9/columns.py,207,integer comparison,0 < v
+v92,v9/columns.py,227,integer comparison,q[2] == '0'
+v92,v9/columns.py,229,float comparison,abs(z[2][0] - b[0]) < 0.55 * h
+v92,v9/columns.py,229,integer comparison,z[0] != i
+v92,v9/columns.py,230,integer comparison,z[3][2] == '0'
+v92,v9/columns.py,231,float comparison,len(zeros) < 0.72 * len(peers)
+v92,v9/columns.py,231,integer comparison,len(zeros) < 3
+v92,v9/columns.py,234,float comparison,"np.sum(p * center) / max(0.001, np.linalg.norm(center)) > 0.73"
+v92,v9/columns.py,259,float comparison,x - last > 0.56 * row_line.H
+v92,v9/columns.py,261,integer comparison,"(idx, j - 1) not in fixes"
+v92,v9/columns.py,270,float comparison,x - last > 1.13 * row_line.H
+v92,v9/columns.py,296,integer comparison,block[-1][2] == 0
+v92,v9/columns.py,301,integer comparison,nd(target) < 3
+v92,v9/columns.py,301,integer comparison,target.count('±') < 1
+v92,v9/columns.py,306,float comparison,"abs(len(tail) - len(target)) > max(8, 0.4 * len(target))"
+v92,v9/columns.py,310,rewrite call,"re.sub('[^0-9]', '', x)"
+v92,v9/columns.py,313,float comparison,"dd > max(1, int(0.17 * nd(target)))"
+v92,v9/columns.py,323,float comparison,"penalty <= max(5, 0.46 * len(target))"
+v92,v9/columns.py,330,integer comparison,line.count('=') < 2
+v92,v9/columns.py,342,integer comparison,len(slots) == len(forms) >= 2
+v92,v9/columns.py,344,integer comparison,count >= 2
+v92,v9/columns.py,379,integer comparison,o.geom[j][0] - o.geom[j - 1][2] < 1
+v92,v9/columns.py,392,integer comparison,seq != o.s[:-2] + '0'
+v92,v9/columns.py,395,rewrite call,"o.s.replace('.', '')"
+v92,v9/columns.py,402,float comparison,abs(q.r - o.r) < 0.36 * row_line.H
+v92,v9/columns.py,403,float comparison,abs(q.x - o.x) < 0.36 * row_line.H
+v92,v9/columns.py,405,integer comparison,sum((len(s) == len(seq) for s in targets)) < 3
+v92,v9/columns.py,420,integer comparison,len(spans) < 4
+v92,v9/columns.py,422,float comparison,"sum((nd(o.s) for o in row_line.best())) < 0.64 * len(row_line.line().replace(' ', ''))"
+v92,v9/columns.py,423,rewrite call,"row_line.line().replace(' ', '')"
+v92,v9/columns.py,426,integer comparison,sum((c.isalpha() for c in row_line.line())) >= 2
+v92,v9/columns.py,430,integer comparison,"sum((h for s, h, p in spans)) < 3"
+v92,v9/columns.py,432,rewrite call,"re.sub('\\d+', '#', s)"
+v92,v9/columns.py,439,float comparison,"sum((a == b for a, b in zip(fmt, t))) >= 0.66 * len(fmt)"
+v92,v9/columns.py,442,integer comparison,matches >= 2
+v92,v9/columns.py,452,rewrite call,"re.sub('\\D', '', s)"
+v92,v9/columns.py,456,float comparison,"LE.distance(a, b) > max(1, 0.12 * len(b))"
+v92,v9/columns.py,456,integer comparison,len(b) < len(a) - 1
+v92,v9/columns.py,485,integer comparison,line.count(src) == 1
+v92,v9/columns.py,486,rewrite call,"re.sub('(?<![0-9.])' + re.escape(src) + '(?![.0-9])', dst, line)"
+v92,v9/columns.py,492,integer comparison,nd(s) >= 2
+v92,v9/columns.py,495,integer comparison,k >= 0
+v92,v9/columns.py,495,integer comparison,line.count('+' + s[1:]) == 1
+v92,v9/columns.py,498,rewrite call,"s.translate(str.maketrans('.,', ',.'))"
+v92,v9/columns.py,499,integer comparison,line.count(alt) == 1
+v92,v9/columns.py,500,rewrite call,"re.sub('(?<![\\d.,])' + re.escape(alt) + '(?![\\d.,])', s, line)"
+v92,v9/columns.py,504,integer comparison,line.count(src) == 1
+v92,v9/columns.py,505,rewrite call,"line.replace(src, dst)"
+v92,v9/columns.py,522,integer comparison,h >= 3 * H
+v92,v9/columns.py,522,integer comparison,x > 5
+v92,v9/columns.py,526,float comparison,"sum((y - 2 <= 0.5 * (row_line.lo + row_line.hi) <= y + h + 2 for x, y, w, h in vertical)) >= 3"
+v92,v9/columns.py,527,float comparison,y - 2 <= 0.5 * (row_line.lo + row_line.hi) <= y + h + 2
+v92,v9/columns.py,536,integer comparison,row_line.H > 11
+v92,v9/columns.py,543,float comparison,"abs(row_line.H / max(1, meta.get('pitch', 0)) - 1.45) < 0.105"
+v92,v9/columns.py,544,integer comparison,nd(s) < 6
+v92,v9/columns.py,544,integer comparison,s.count('.') >= 3
+v92,v9/columns.py,548,integer comparison,nd(s) >= 4
+v92,v9/columns.py,555,integer comparison,len(raw[i]) <= 3
+v92,v9/columns.py,563,integer comparison,len(s) > 5
+v92,v9/columns.py,563,integer comparison,nd(s) > 2
+v92,v9/engine.py,22,integer comparison,gray.ndim != 2
+v92,v9/engine.py,24,integer comparison,np.ptp(gray) == 0
+v92,v9/engine.py,29,integer comparison,nd(old) < 6
+v92,v9/engine.py,31,integer comparison,self.revision < 92
+v92,v9/engine.py,37,integer comparison,gray < 160
+v92,v9/engine.py,41,integer comparison,"np.diff(np.r_[0, vertical.any(0), 0]) == 1"
+v92,v9/engine.py,42,integer comparison,count < 4
+v92,v9/engine.py,49,float comparison,old.count(':') > len(old.splitlines()) * 0.85
+v92,v9/engine.py,50,integer comparison,self.info['pitch'] > 10
+v92,v9/engine.py,55,float comparison,old.count(':') > len(old.splitlines()) * 0.8
+v92,v9/engine.py,56,integer comparison,self.info['pitch'] < 10
+v92,v9/engine.py,58,rewrite call,"re.sub('(?<=\\d)>(?=\\d{2}\\b)', ':', old)"
+v92,v9/engine.py,59,float comparison,nd(old) < len(old) * 0.05
+v92,v9/engine.py,59,integer comparison,len(old) > 1200
+v92,v9/engine.py,61,float comparison,sum((len(is_kr.findall(x)) for x in old.splitlines())) > 0.28 * len(old)
+v92,v9/engine.py,63,float comparison,nd(old) < 0.09 * len(old)
+v92,v9/engine.py,69,integer comparison,self.revision >= 92
+v92,v9/engine.py,70,integer comparison,sum((row_line.nd() for row_line in ls)) > 2 * nd(old)
+v92,v9/engine.py,73,integer comparison,nd(alternative) > 2 * nd(old)
+v92,v9/engine.py,79,integer comparison,self.revision == 90
+v92,v9/engine.py,81,integer comparison,self.revision == 91
+v92,v9/engine.py,83,integer comparison,self.revision == 93
+v92,v9/fields.py,24,float comparison,"h >= max(H * 4, len(ink) * 0.55)"
+v92,v9/fields.py,25,integer comparison,len(xs) < 5
+v92,v9/fields.py,36,rewrite call,"''.join((o.s for o in obs)).replace('()', '0')"
+v92,v9/fields.py,44,integer comparison,"evidence[','] < 8"
+v92,v9/fields.py,44,integer comparison,sum(evidence.values()) < len(xs) * 2
+v92,v9/fields.py,46,float comparison,"evidence[','] < evidence['.'] * 1.4"
+v92,v9/fields.py,52,float comparison,n < 0.42 * len(xs)
+v92,v9/fields.py,56,rewrite call,"re.sub('^(\\d{1,3})[:.](\\d{3})$', '\\1,\\2', s)"
+v92,v9/fields.py,58,integer comparison,"len(re.findall('[.,]', first[z.end():])) >= 4"
+v92,v9/fields.py,72,integer comparison,"np.diff(np.r_[0, v, 0]) == 1"
+v92,v9/fields.py,75,integer comparison,hits >= 3
+v92,v9/fields.py,84,integer comparison,k == 1
+v92,v9/fields.py,86,integer comparison,len(measured) < 2
+v92,v9/fields.py,94,rewrite call,"m.replace('+', '*')"
+v92,v9/fields.py,95,rewrite call,"row_line.line().replace('()', '0')"
+v92,v9/fields.py,99,integer comparison,len(measured) >= 2
+v92,v9/fields.py,103,rewrite call,"re.sub('(?<=\\d)([.,]) +(?=\\d)', '\\1', candidate)"
+v92,v9/fields.py,104,rewrite call,"re.sub('(?<=\\d) +(?=[.,]\\d)', '', candidate)"
+v92,v9/fields.py,105,rewrite call,"re.sub('(?<!\\S)- (?=\\d+\\.\\d+±)', '-', candidate)"
+v92,v9/fields.py,106,rewrite call,"re.sub('(?<=\\d)\\(\\)', '0', candidate)"
+v92,v9/fields.py,112,integer comparison,len(right.split('.')[-1]) == 3
+v92,v9/fields.py,113,rewrite call,"right.replace('.', ',')"
+v92,v9/fields.py,117,rewrite call,"val.replace('+', '*')"
+v92,v9/fields.py,118,integer comparison,nd(z[0]) > nd(val)
+v92,v9/fields.py,122,rewrite call,"re.sub('(?<!\\S)[+*]{1,3}(?=\\d+[.,]\\d+±)', lambda m: '*' * min(2, len(m[0])), candidate)"
+v92,v9/fields.py,131,rewrite call,"candidate.replace('++', '**')"
+v92,v9/fields.py,131,rewrite call,"candidate.replace('++', '**').replace('**+', '**')"
+v92,v9/fields.py,131,rewrite call,"candidate.replace('++', '**').replace('**+', '**').replace('<:', '<')"
+v92,v9/fields.py,131,rewrite call,"candidate.replace('++', '**').replace('**+', '**').replace('<:', '<').replace('>:', '>')"
+v92,v9/fields.py,136,rewrite call,"re.sub('\\s+\\.\\s+(?=[*+\\d])', ' ', candidate)"
+v92,v9/fields.py,137,rewrite call,"re.sub('(?<=\\d)\\. +(?=\\d)', '.', candidate)"
+v92,v9/fields.py,139,rewrite call,"re.sub('(?<!\\S)\\+(?=\\d+[.,]\\d+±)', '*', candidate)"
+v92,v9/fields.py,141,rewrite call,"candidate.replace(' - ', ' — ')"
+v92,v9/fields.py,162,integer comparison,abs(len(prefix[0]) - len(head[0])) <= 3
+v92,v9/fields.py,163,integer comparison,len(head[0].strip()) > 1
+v92,v9/fields.py,167,integer comparison,"abs(nd(candidate) - nd(s)) <= max(len(m) * 2, 6)"
+v92,v9/fields.py,168,float comparison,"LE.normalized_distance(candidate, s) < 0.69"
+v92,v9/fields.py,189,rewrite call,"row_line.line().replace('..', '.')"
+v92,v9/fields.py,190,integer comparison,'+' + v[1:] in candidate
+v92,v9/fields.py,190,integer comparison,"len(re.findall('\\b\\d{3,}\\b', candidate)) >= 3"
+v92,v9/fields.py,193,rewrite call,"candidate.replace('+' + v[1:], v)"
+v92,v9/fields.py,194,integer comparison,nd(candidate) > nd(s) + 1
+v92,v9/policy.py,37,integer comparison,n < 4
+v92,v9/policy.py,37,integer comparison,np.ptp(x) == 0
+v92,v9/policy.py,44,integer comparison,x[splits - 1] == x[splits]
+v92,v9/policy.py,47,integer comparison,cost[j] >= total * np.exp(-2 * np.log(n) / n)
+v92,v9/policy.py,63,integer comparison,len(offsets) >= 4
+v92,v9/resegment.py,18,float comparison,len(pm) < 0.48 * len(group)
+v92,v9/resegment.py,18,integer comparison,group[0].role == 'sep'
+v92,v9/resegment.py,18,integer comparison,len(pm) < 3
+v92,v9/resegment.py,25,integer comparison,nd(row_line.line()) < 3
+v92,v9/resegment.py,28,integer comparison,abs(p.row - i) < 16
+v92,v9/resegment.py,31,integer comparison,len(col) >= 2
+v92,v9/resegment.py,43,integer comparison,seq.count('±') != 1
+v92,v9/resegment.py,50,float comparison,abs(pos - (x + r) / 2) > 0.32 * row_line.H
+v92,v9/resegment.py,52,float comparison,boxes[-1][2] - x < 1.45 * row_line.H
+v92,v9/resegment.py,55,integer comparison,boxes[-1][2] < o.r - 1
+v92,v9/resegment.py,59,float comparison,0.4 * row_line.H < b - y < 1.45 * row_line.H
+v92,v9/resegment.py,60,float comparison,abs(row_line.H - np.median([m.h for m in peer])) > 0.27 * row_line.H
+v92,v9/resegment.py,80,integer comparison,pm != 1
+v92,v9/resegment.py,83,integer comparison,len(block) < 2
+v92,v9/resegment.py,89,integer comparison,len(digithead) > 3
+v92,v9/resegment.py,104,integer comparison,matches[k][0] == head[k]
+v92,v9/resegment.py,112,rewrite call,"re.sub('[^0-9]', '', s)"
+v92,v9/resegment.py,114,float comparison,abs(len(tail) - len(target)) > 0.22 * len(target) + 3
+v92,v9/resegment.py,116,float comparison,"LE.distance(digits(tail), digits(target)) > max(2, 0.26 * nd(target))"
+v92,v9/resegment.py,118,float comparison,"LE.distance(tail, target) > 0.43 * len(target)"
+v92,v9/resegment.py,122,float comparison,"sum((c.isalpha() for c in tail)) > max(2, len(fields) * 1.1)"
+v92,v9/resegment.py,137,integer comparison,"sum((bool(re.fullmatch('[+-]?\\d*[.,:]\\d{1,3}', s)) for s in fields)) < 5"
+v92,v9/resegment.py,149,integer comparison,len(records) < 3
+v92,v9/resegment.py,152,float comparison,support < 0.6 * sum(marks.values())
+v92,v9/resegment.py,168,integer comparison,d != len(m[3])
+v92,v9/resegment.py,170,integer comparison,n < 2
+v92,v9/resegment.py,171,float comparison,n < 0.62 * sum(counter.values())
+v92,v9/resegment.py,175,integer comparison,precision == 3
+v92,v9/resegment.py,185,float comparison,o.r - o.x < 0.5 * row_line.H
+v92,v9/resegment.py,187,integer comparison,len(dots) >= 4
+v92,v9/resegment.py,191,integer comparison,o.x <= dots[0].x + pitch * (len(dots) + 2)
+v92,v9/resegment.py,194,integer comparison,pitch > 1
+v92,v9/resegment.py,195,integer comparison,len(group) >= 4
+v92,v9/resegment.py,196,float comparison,"np.percentile(abs(np.diff([o.x for o in group]) - pitch), 75) < 0.24 * pitch"
+v92,v9/resegment.py,208,integer comparison,"np.diff(np.r_[0, proj, 0]) == 1"
+v92,v9/resegment.py,209,integer comparison,n < 4
+v92,v9/resegment.py,215,rewrite call,"re.sub('(\\d) +([:,]\\d{3}\\b)', '\\1\\2', physical)"
+v92,v9/resegment.py,226,integer comparison,visual[:-4] == tok[:-4]
+v92,v9/resegment.py,227,integer comparison,visual[-3:] == tok[-3:]
+v92,v9/resegment.py,232,rewrite call,"re.sub('(?<=\\d) - (?=\\d+,\\d{3}\\b)', ' ', tail)"
+v92,v9/resegment.py,233,rewrite call,"re.sub('\\d+$', re.match('\\d+', head.s)[0], leading[1])"
+v92,v9/resegment.py,237,integer comparison,precision <= 2
+v92,v9/resegment.py,237,integer comparison,row_line.H < 14
+v92,v9/resegment.py,241,float comparison,o.x - cells[-1][1] < 0.69 * row_line.H
+v92,v9/resegment.py,253,float comparison,0.71 * row_line.H <= b - y <= 1.31 * row_line.H
+v92,v9/resegment.py,266,integer comparison,min((sum((z[4] == c for z in glyphs)) for c in '35')) >= 7
+v92,v9/resegment.py,266,integer comparison,z[4] == c
+v92,v9/resegment.py,269,integer comparison,z[4] == c
+v92,v9/resegment.py,275,integer comparison,(d < 0) == bool(k)
+v92,v9/resegment.py,275,integer comparison,d < 0
+v92,v9/resegment.py,276,integer comparison,len(cluster) >= 6
+v92,v9/resegment.py,281,float comparison,abs(diff) < 0.005
+v92,v9/resegment.py,283,integer comparison,diff > 0
+v10,v10/geometry.py,70,integer comparison,h <= stroke * 2
+v10,v10/geometry.py,89,integer comparison,density > cutoff ** 2
+v10,v10/geometry.py,94,integer comparison,lo - rows[-1][1] <= stroke
+v10,v10/geometry.py,95,integer comparison,"min(hi - lo, rows[-1][1] - rows[-1][0]) < height / 2"
+v10,v10/geometry.py,105,integer comparison,"b - a < max(1, height / 2)"
+v10,v10/geometry.py,111,integer comparison,i + 1 < len(rows)
+v10,v10/geometry.py,114,float comparison,"b - a > max(height + 2 * stroke, height * 1.5)"
+v10,v10/geometry.py,117,float comparison,min((abs(j - e) for e in edges)) >= height * 0.75
+v10,v10/geometry.py,119,integer comparison,density[j] < levels.boundary ** 2
+v10,v10/geometry.py,131,integer comparison,"body[:, cv2.CC_STAT_AREA] > 1"
+v10,v10/geometry.py,139,integer comparison,erased != 0
+v10,v10/geometry.py,141,integer comparison,"stats[:, 4] >= max(1, round(stroke))"
+v10,v10/distributions.py,24,integer comparison,n < 4
+v10,v10/distributions.py,24,integer comparison,x[0] == x[-1]
+v10,v10/distributions.py,32,integer comparison,x[steps - 1] == x[steps]
+v10,v10/distributions.py,36,integer comparison,gain <= 0
+v10,v10/distributions.py,53,integer comparison,x > 0
+v10,v10/distributions.py,81,integer comparison,len(diffs) * scores[i] ** 2 <= np.log(len(steps) * len(diffs))
+v10,v10/distributions.py,81,integer comparison,scores[i] <= 0
+v10,v10/distributions.py,85,float comparison,residual <= 1.0
+v10,v10/classify.py,47,integer comparison,margin > 0
+v10,v10/classify.py,47,integer comparison,margin > 0
+v10,v10/classify.py,76,integer comparison,len(points) < 2
+v10,v10/classify.py,103,integer comparison,loss.max() <= np.log(26)
+v10,v10/classify.py,111,integer comparison,labels < 52
+v10,v10/classify.py,115,integer comparison,odds > 0
+v10,v10/classify.py,125,integer comparison,labels < 52
+v10,v10/classify.py,126,integer comparison,letters.sum() > len(labels) / 2
+v10,v10/classify.py,129,integer comparison,np.diff(indices) == 1
+v10,v10/flow.py,47,integer comparison,item[0] - groups[-1][0][0] > 2 * radius
+v10,v10/flow.py,51,integer comparison,"len({t.row for _, t, _, _ in group}) < 2"
+v10,v10/flow.py,82,integer comparison,r[0] > left[2]
+v10,v10/flow.py,89,integer comparison,min(outside) > 0
+v10,v10/flow.py,105,integer comparison,"prev.text[-1] in '.,:'"
+v10,v10/flow.py,105,integer comparison,"t.text[0] in '.,:'"
+v10,v10/flow.py,111,integer comparison,prev.text[-1] == t.text[0]
+v10,v10/flow.py,127,rewrite call,"s.replace(' ', '')"
+v10,v10/flow.py,130,float comparison,"max(ratios, default=0) < 0.5"
+v10,v10/flow.py,136,integer comparison,hangul(kr) > 1
+v10,v10/optical.py,34,integer comparison,n == 0
+v10,v10/optical.py,131,integer comparison,t - s >= height / 2
+v10,v10/document.py,21,integer comparison,gray.ndim != 2
+v101,v10/geometry.py,70,integer comparison,h <= stroke * 2
+v101,v10/geometry.py,89,integer comparison,density > cutoff ** 2
+v101,v10/geometry.py,94,integer comparison,lo - rows[-1][1] <= stroke
+v101,v10/geometry.py,95,integer comparison,"min(hi - lo, rows[-1][1] - rows[-1][0]) < height / 2"
+v101,v10/geometry.py,105,integer comparison,"b - a < max(1, height / 2)"
+v101,v10/geometry.py,111,integer comparison,i + 1 < len(rows)
+v101,v10/geometry.py,114,float comparison,"b - a > max(height + 2 * stroke, height * 1.5)"
+v101,v10/geometry.py,117,float comparison,min((abs(j - e) for e in edges)) >= height * 0.75
+v101,v10/geometry.py,119,integer comparison,density[j] < levels.boundary ** 2
+v101,v10/geometry.py,131,integer comparison,"body[:, cv2.CC_STAT_AREA] > 1"
+v101,v10/geometry.py,139,integer comparison,erased != 0
+v101,v10/geometry.py,141,integer comparison,"stats[:, 4] >= max(1, round(stroke))"
+v101,v10/distributions.py,24,integer comparison,n < 4
+v101,v10/distributions.py,24,integer comparison,x[0] == x[-1]
+v101,v10/distributions.py,32,integer comparison,x[steps - 1] == x[steps]
+v101,v10/distributions.py,36,integer comparison,gain <= 0
+v101,v10/distributions.py,53,integer comparison,x > 0
+v101,v10/distributions.py,81,integer comparison,len(diffs) * scores[i] ** 2 <= np.log(len(steps) * len(diffs))
+v101,v10/distributions.py,81,integer comparison,scores[i] <= 0
+v101,v10/distributions.py,85,float comparison,residual <= 1.0
+v101,v10/classify.py,47,integer comparison,margin > 0
+v101,v10/classify.py,47,integer comparison,margin > 0
+v101,v10/classify.py,76,integer comparison,len(points) < 2
+v101,v10/classify.py,103,integer comparison,loss.max() <= np.log(26)
+v101,v10/classify.py,111,integer comparison,labels < 52
+v101,v10/classify.py,115,integer comparison,odds > 0
+v101,v10/classify.py,125,integer comparison,labels < 52
+v101,v10/classify.py,126,integer comparison,letters.sum() > len(labels) / 2
+v101,v10/classify.py,129,integer comparison,np.diff(indices) == 1
+v101,v10/flow.py,47,integer comparison,item[0] - groups[-1][0][0] > 2 * radius
+v101,v10/flow.py,51,integer comparison,"len({t.row for _, t, _, _ in group}) < 2"
+v101,v10/flow.py,82,integer comparison,r[0] > left[2]
+v101,v10/flow.py,89,integer comparison,min(outside) > 0
+v101,v10/flow.py,105,integer comparison,"prev.text[-1] in '.,:'"
+v101,v10/flow.py,105,integer comparison,"t.text[0] in '.,:'"
+v101,v10/flow.py,111,integer comparison,prev.text[-1] == t.text[0]
+v101,v10/flow.py,127,rewrite call,"s.replace(' ', '')"
+v101,v10/flow.py,130,float comparison,"max(ratios, default=0) < 0.5"
+v101,v10/flow.py,136,integer comparison,hangul(kr) > 1
+v101,v10/optical.py,34,integer comparison,n == 0
+v101,v10/optical.py,131,integer comparison,t - s >= height / 2
+v101,v10/document.py,21,integer comparison,gray.ndim != 2
+v101,v10/margins.py,21,integer comparison,letters == 0
+v101,v10/margins.py,47,integer comparison,"(left, top, right, bottom) == (0, 0, width, height)"
+v101,v10/revised.py,9,integer comparison,gray.ndim != 2
